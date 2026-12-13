@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Jukebox · Published vacancy rankings</title>
+    <style>body{font:16px/1.55 system-ui;color:#25212e;max-width:1080px;margin:6vw auto;padding:0 24px}
+    h1{font-size:clamp(29px,4vw,46px);line-height:1.12} small,a{color:#6b1cbe} section{overflow:auto}
+    p{max-width:84ch;color:#585466}table{width:100%;border-collapse:collapse;text-align:right;font-size:14px}
+    th,td{padding:14px 9px;border-bottom:1px solid #ede9ec;white-space:nowrap} th:first-child{text-align:left}
+    tbody tr:first-child{background:#f4effe}header{background:#f4effe;padding:16px;border-radius:10px}</style>
+    <small>JUKEBOX / MODEL LAB &nbsp; · &nbsp; AUXILIARY STUDY</small>
+    <h1>Which vacancy fits a résumé?</h1><p>Each query is one anonymized résumé. The model ranks five job listings.
+    This study measures the reverse of sourcing candidates from a hiring brief. It cannot validate a recruiter’s shortlist.</p>
+    <header>30 résumés &nbsp; · &nbsp; 5 shared vacancies &nbsp; · &nbsp; 58 valid human rankings &nbsp; · &nbsp; 8 fixed models</header>
+    <h2>Agreement with human judgments</h2>
+    <section><table><thead><tr><th>Model</th><th>Pairs</th><th>Rater 1</th><th>Rater 2</th><th>Top choice</th>
+    <th>nDCG@5</th><th>Pair change · 95% CI</th></tr></thead><tbody><tr><th>Keyword overlap</th><td>61.5%</td>
+             <td>65.0%</td><td>58.3%</td><td>38.3%</td>
+             <td>0.7890</td><td>+0.0% to +0.0%</td></tr><tr><th>BM25</th><td>60.8%</td>
+             <td>64.3%</td><td>57.7%</td><td>35.0%</td>
+             <td>0.7824</td><td>-2.3% to +1.0%</td></tr><tr><th>Vocabulary hybrid</th><td>60.2%</td>
+             <td>61.1%</td><td>59.0%</td><td>28.3%</td>
+             <td>0.7642</td><td>-3.3% to +0.3%</td></tr><tr><th>Pairwise linear</th><td>59.8%</td>
+             <td>65.0%</td><td>55.3%</td><td>25.0%</td>
+             <td>0.7626</td><td>-5.3% to +2.0%</td></tr><tr><th>MiniLM L6 · int8</th><td>39.5%</td>
+             <td>40.7%</td><td>39.0%</td><td>16.7%</td>
+             <td>0.6708</td><td>-28.3% to -15.3%</td></tr><tr><th>Boosted trees</th><td>36.5%</td>
+             <td>37.1%</td><td>35.7%</td><td>6.7%</td>
+             <td>0.6301</td><td>-31.3% to -18.7%</td></tr><tr><th>Clause network</th><td>32.5%</td>
+             <td>22.5%</td><td>41.7%</td><td>6.7%</td>
+             <td>0.6192</td><td>-35.7% to -22.3%</td></tr><tr><th>Clause + attribution</th><td>32.5%</td>
+             <td>22.5%</td><td>41.7%</td><td>6.7%</td>
+             <td>0.6192</td><td>-35.7% to -22.3%</td></tr></tbody></table></section>
+    <p>Each ranking has ten job pairs. The primary metric counts how often the model and the reviewer order a pair the same way.
+    Average over valid reviewers for each résumé, then over résumés. Chance agreement is 50%.
+    The interval compares each model with keyword overlap using 10,000 paired bootstrap draws, resampling résumés.</p>
+    <h2>What limits this test?</h2><p>Rater 1 repeated job IDs on résumés 9 and 28. We excluded those two rankings and kept the other rater’s judgments.
+    On the 28 valid pairs of rankings the reviewers agreed on 56.8% of job pairs and
+    17.9% of top choices. The same vacancies recur across all queries.
+    No model trained on these labels. MiniLM truncated long inputs at 512 tokens.</p>
+    <p>Source · <a href="https://github.com/NataliaVanetik/vacancy-resume-matching-dataset/tree/7ee8f043c6e31ee94cb67f5e60b069901b533adf">Published dataset</a> ·
+    <a href="https://doi.org/10.3390/info14080468">N. Vanetik and G. Kogan (2023), Job Vacancy Ranking with Sentence Embeddings, Keywords, and Named Entities. Information 14(8), 468.</a></p></html>
