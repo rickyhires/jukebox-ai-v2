@@ -44,6 +44,18 @@ def overview():
     if not file.is_file():
         return None
     summary = json.loads(file.read_bytes())
+    studies = []
+    for slug, title, note in (
+        ("evidence-1", "Generated test", "Held-out briefs from the same fictional generator used for training."),
+        ("challenge-1", "Independent challenge", "Separately written fictional cases. These results informed the hybrid design."),
+        ("transfer-1", "Fresh transfer test", "New fictional briefs written separately. The hybrid was frozen before scoring."),
+        ("regression-1", "Regression check", "The original 900 cases reused to measure later changes. These cases were already known."),
+    ):
+        source = RUN.parent / slug / "summary.json"
+        if source.is_file():
+            data = json.loads(source.read_bytes())
+            studies.append(dict(title=title, note=note, run=slug, models=data["models"],
+                                briefs=data["counts"]["test"], pool=data["pool_size"]))
     return {k: summary[k] for k in ("run", "counts", "pool_size", "models", "champion", "cost_usd")} | {
-        "available": ["lexical", *BUNDLED, "checked", "hybrid"],
+        "available": ["lexical", *BUNDLED, "checked", "hybrid"], "studies": studies,
     }

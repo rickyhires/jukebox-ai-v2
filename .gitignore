@@ -1,5 +1,8 @@
 # Private data, secrets, portable services and generated runs
 .local/
+# Keep Markdown notes on the author's machine.
+*.[mM][dD]
+*.[mM][aA][rR][kK][dD][oO][wW][nN]
 planning/
 *.onnx
 *.bin

@@ -1,0 +1,148 @@
+.lab .panel {
+  margin-bottom: 20px;
+}
+.labPad,
+.labBanner {
+  padding: 24px;
+}
+.lab .labBanner {
+  background: linear-gradient(113deg, #faf8ff, #efe5ff);
+  border-color: #e5d6fb;
+}
+.labBanner > .row {
+  color: var(--violet);
+  font-size: 13px;
+  font-weight: 600;
+}
+.labBanner h2 {
+  margin: 15px 0 6px;
+  font-weight: 625;
+  font-size: 26px;
+  letter-spacing: -0.8px;
+}
+.lab p {
+  color: #615c6b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.labStats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 22px;
+}
+.labStats > div {
+  display: grid;
+  gap: 5px;
+}
+.labStats strong {
+  font-size: 24px;
+  font-weight: 580;
+  letter-spacing: -0.8px;
+}
+.labStats small {
+  color: #676273;
+}
+.lab .labTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  border-bottom: 1px solid var(--line);
+}
+.labTabs button {
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #74717b;
+  border-bottom: 2px solid transparent;
+}
+.labTabs button[aria-pressed='true'] {
+  color: var(--violet);
+  border-bottom-color: var(--purple);
+}
+.lab table {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.lab td,
+.lab th {
+  padding: 12px 10px;
+  font-size: 13px;
+}
+.lab td:first-child {
+  font-weight: 550;
+}
+.labBar {
+  width: 70px;
+  height: 7px;
+  border-radius: 5px;
+  background: #eeecf2;
+  overflow: hidden;
+}
+.labBar > div {
+  height: 100%;
+  border-radius: inherit;
+  background: #9354da;
+}
+.labPad > label {
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.labPad textarea,
+.labPad input {
+  font-weight: 400;
+  line-height: 1.55;
+}
+.labActivate,
+.trialResult {
+  border-top: 1px solid var(--line);
+  padding-top: 17px;
+}
+.trialResult {
+  display: grid;
+  grid-template-columns: 26px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+}
+.trialResult span {
+  background: var(--lilac);
+  color: var(--violet);
+  padding: 4px;
+  text-align: center;
+  border-radius: 6px;
+}
+.labPad h3 {
+  margin: 16px 0 12px;
+}
+@media (max-width: 760px) {
+  .lab .pageTitle,
+  .lab .pageTitle > .row {
+    flex-wrap: wrap;
+  }
+  .labPad,
+  .labBanner {
+    padding: 16px;
+  }
+  .labStats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .lab .pageTitle a {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+  .labTabs button {
+    padding: 8px 5px;
+    font-size: 12px;
+  }
+  .labPad select {
+    max-width: 100%;
+  }
+  .trialResult {
+    grid-template-columns: 28px 1fr;
+  }
+  .trialResult small {
+    grid-column: 2;
+  }
+}

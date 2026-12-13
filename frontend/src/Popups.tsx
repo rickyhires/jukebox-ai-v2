@@ -36,7 +36,7 @@ export function Popups() {
   if (modal === 'quick') {
     const people = lookup.data?.people.slice(0, 10) || []
     const projects = db.projects.filter((p) => match(p.name))
-    const paths = ['Home', 'Projects', 'Sequences', 'Contacts', 'Analytics'].filter(match)
+    const paths = ['Home', 'Projects', 'Sequences', 'Contacts', 'Analytics', 'Model lab'].filter(match)
     return (
       <Modal title="Quick search" close={close}>
         <div className="modalBody quickList">
@@ -70,7 +70,7 @@ export function Popups() {
             </button>
           ))}
           {paths.map((s) => (
-            <button key={s} onClick={() => navigate(s.toLowerCase())}>
+            <button key={s} onClick={() => navigate(s === 'Model lab' ? 'models' : s.toLowerCase())}>
               {s}
               <ChevronRight className="end" />
             </button>
@@ -264,6 +264,19 @@ export function Popups() {
               >
                 <select value={model} onChange={(e) => setModel(e.target.value)}>
                   <option value="">Keyword matching</option>
+                  {db.benchmark?.models
+                    .filter((m) => m.key !== 'lexical' && db.benchmark?.available.includes(m.key))
+                    .map((m) => (
+                      <option key={m.key} value={m.key}>
+                        {m.label} · local
+                      </option>
+                    ))}
+                  {db.benchmark && (
+                    <>
+                      <option value="checked">Clause + attribution · local</option>
+                      <option value="hybrid">Vocabulary hybrid · local</option>
+                    </>
+                  )}
                   {db.models.map((m) => (
                     <option value={m.id} key={m.id}>
                       {dateText(m.created)} · {m.id.slice(0, 8)} · nDCG{' '}

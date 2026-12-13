@@ -740,7 +740,10 @@ function SearchWork() {
               )}
               {state.model && (
                 <p>
-                  Passage model · {data.model_status} · {data.counts.model_assessed} profiles assessed
+                  {db.benchmark?.studies.flatMap((s) => s.models).find((m) => m.key === state.model)
+                    ?.label || 'Passage model'}{' '}
+                  · {data.model_status.replaceAll('_', ' ')} · {data.counts.model_assessed} profiles
+                  assessed
                 </p>
               )}
               {tab === 'Insights' ? (

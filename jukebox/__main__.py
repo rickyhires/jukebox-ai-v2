@@ -10,7 +10,7 @@ from uuid import UUID
 import psycopg
 
 from tools.database import opened
-from . import experiments, projects
+from . import experiments, models, projects
 from .demo import demo, summary
 from .directory import import_csv
 from .plan import draft, read_json
@@ -39,7 +39,7 @@ def parser():
     source.add_argument("--query", help="Keywords only. Use a reviewed plan for mandatory conditions.")
     source.add_argument("--project")
     query.add_argument("--version", type=int)
-    query.add_argument("--model", type=UUID, help="Optional local training run ID.")
+    query.add_argument("--model", help="clause, trees, linear, lexical or a local training run UUID.")
     query.add_argument("--pool", type=int, default=Budget.pool)
     query.add_argument("--assess", type=int, default=Budget.assess)
     query.add_argument("--display", type=int, default=Budget.display)
@@ -89,7 +89,7 @@ def execute(conn, args):
                 raise ValueError("Use --version with --project.")
             plan = read_json(args.plan) if args.plan else draft(args.query)
         budget = Budget(args.pool, args.assess, args.display, args.passages)
-        scorer = experiments.load(conn, args.model) if args.model else None
+        scorer = models.load(conn, args.model)
         result = search_snapshot(conn, snapshot, plan, budget=budget, scorer=scorer)
         return dict(project=args.project, version=version, model=args.model, **asdict(result))
     if args.command == "save-plan":

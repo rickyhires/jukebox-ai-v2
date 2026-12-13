@@ -2,6 +2,7 @@ import { createRoot } from 'react-dom/client'
 import { useEffect } from 'react'
 import {
   Bell,
+  FlaskConical,
   ChartNoAxesCombined,
   ChevronRight,
   ChevronsUpDown,
@@ -25,6 +26,7 @@ import {
 } from 'lucide-react'
 import { Context, go, initials, roleUrl, useApp, useWorkspace } from './store'
 import { IconBtn, Loader } from './ui'
+import { Models } from './Models'
 import { Home } from './Home'
 import { Projects, ProjectPage } from './Project'
 import { People, Profile } from './People'
@@ -38,6 +40,7 @@ const links: [string, string, LucideIcon][] = [
   ['sequences', 'Sequences', Mail],
   ['contacts', 'Contacts', UsersRound],
   ['analytics', 'Analytics', ChartNoAxesCombined],
+  ['models', 'Model lab', FlaskConical],
 ]
 function Navigation() {
   const {
@@ -232,6 +235,8 @@ function Content() {
             <Projects />
           ) : page === 'sequences' ? (
             <Sequences />
+          ) : page === 'models' ? (
+            <Models />
           ) : page === 'contacts' ? (
             <People />
           ) : (

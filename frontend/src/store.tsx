@@ -71,7 +71,30 @@ export type State = {
   presets?: { name: string; list: Preference[] }[]
   dismissed?: boolean
 }
+export type Scorecard = {
+  key: string
+  label: string
+  ndcg10: number
+  delta: number
+  precision10: number
+  p50_ms: number
+  p95_ms: number
+  ci: [number, number]
+  wins: number
+  losses: number
+}
+export type Benchmark = {
+  run: string
+  counts: { train: number; dev: number; test: number }
+  pool_size: number
+  champion: string
+  available: string[]
+  studies: { title: string; note: string; run: string; models: Scorecard[]; briefs: number; pool: number }[]
+  models: Scorecard[]
+  cost_usd: number
+}
 export type Workspace = {
+  benchmark?: Benchmark
   owner: string
   revision: number
   state: State

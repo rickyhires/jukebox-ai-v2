@@ -15,7 +15,7 @@ import psycopg
 from psycopg.types.json import Jsonb
 
 from tools.database import ROOT, opened, connect
-from . import experiments, projects
+from . import experiments, models as ranking_models, projects
 from .directory import COLUMNS, import_rows, read_directory
 from .rules import experience
 from .plan import validate
@@ -88,7 +88,7 @@ def bootstrap(conn, requested=None):
         """SELECT id,created_at,metrics FROM learning.run WHERE model_id=%s
            AND status='completed' ORDER BY created_at DESC""", (experiments.MODEL,))]
     data = dict(sources=sources, snapshot=snapshot, projects=[], people=[], total=0, events=[], owner=getpass.getuser(),
-                revision=revision, state=state, models=models, columns=COLUMNS)
+                revision=revision, state=state, models=models, columns=COLUMNS, benchmark=ranking_models.overview())
     if not snapshot:
         return data
     data["total"] = conn.execute("""SELECT count(*) FROM directory.person
@@ -210,6 +210,17 @@ def vocabulary(conn, snapshot, brief):
 def dispatch(conn, route, data):
     if route == "workspace":
         return bootstrap(conn, data.get("snapshot"))
+    if route == "model-preview":
+        brief, passages, key = data["brief"], data["passages"], data["model"]
+        validate({"brief": brief})
+        if ((key not in ranking_models.BUNDLED and key not in ("checked", "hybrid")) or not isinstance(passages, list)
+                or not 2 <= len(passages) <= 10
+                or not all(isinstance(t, str) and 0 < len(t.strip()) <= 2000 for t in passages)):
+            raise ValueError("Choose a local model and 2 to 10 short excerpts.")
+        from .ranking import Lexical
+        def order(scorer):
+            return sorted(range(len(passages)), key=lambda i: -scorer.score(brief, passages[i]))
+        return dict(baseline=order(Lexical()), ranked=order(ranking_models.load(conn, key)))
     if route == "headers":
         return preview_file(data)
     if route == "import":
@@ -240,7 +251,7 @@ def dispatch(conn, route, data):
         return dict(counts=search_counts(conn, snapshot, data["plan"]))
     if route == "search":
         plan = data["plan"]
-        model = experiments.load(conn, UUID(data["model"])) if data.get("model") else None
+        model = ranking_models.load(conn, data.get("model"))
         result = search_snapshot(conn, snapshot, plan, budget=Budget(display=200), scorer=model)
         keys = [r.person for r in result.results] + list(result.unverified)
         return asdict(result) | dict(people=roster(conn, snapshot, keys))
@@ -287,7 +298,7 @@ class Handler(BaseHTTPRequestHandler):
         host = f"127.0.0.1:{self.server.server_port}"
         return self.headers.get("Host") == host and self.headers.get("Origin", "http://" + host) == "http://" + host
 
-    def reply(self, code, body, mime="application/json"):
+    def reply(self, code, body, mime="application/json", *, report=False):
         if not isinstance(body, bytes):
             body = json.dumps(body, default=str, allow_nan=False).encode()
         self.send_response(code)
@@ -295,8 +306,13 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
-        self.send_header("Content-Security-Policy", "default-src 'self'; style-src 'self' 'unsafe-inline'; "
-                         "img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
+        if report:
+            from benchmarks.report import SCRIPT_HASH
+            policy = f"default-src 'none'; style-src 'unsafe-inline'; script-src {SCRIPT_HASH}; "
+        else:
+            policy = "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
+        self.send_header("Content-Security-Policy", policy +
+                         "frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
         self.end_headers()
         self.wfile.write(body)
 
@@ -304,6 +320,11 @@ class Handler(BaseHTTPRequestHandler):
         if not self.allowed():
             return self.reply(403, {})
         name = self.path.split("?")[0].lstrip("/") or "index.html"
+        if name == "benchmarks/evidence-1":
+            file = ranking_models.RUN / "report.html"
+            if file.is_file():
+                return self.reply(200, file.read_bytes(), "text/html; charset=utf-8", report=True)
+            return self.reply(404, {})
         file = (BUILD / name).resolve()
         if not file.is_relative_to(BUILD.resolve()) or not file.is_file():
             return self.reply(404, {})
