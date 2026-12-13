@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "transfer-01",
+    "family": "cloud-reliability",
+    "brief": "Own Kubernetes rollouts with Argo CD, ideally at a payments company.",
+    "rows": [
+      {
+        "id": "transfer-01-01",
+        "text": "Implemented Argo CD application sets and migrated twelve payment services onto them. The SRE lead owned go-live.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-01-02",
+        "text": "As release lead for merchant payouts, I moved our Kubernetes services to Argo CD and now set promotion and rollback policy.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-01-03",
+        "text": "Looking for my first opportunity to work with Argo CD on a Kubernetes team.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-01-04",
+        "text": "Managed releases for a digital wallet, from approving changes in Argo CD to monitoring each Kubernetes rollout.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-01-05",
+        "text": "Sold managed Kubernetes and Argo CD support packages to fintech buyers.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-01-06",
+        "text": "Accountable for every production Kubernetes rollout at a streaming service. We use Argo CD for all promotions.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-01-07",
+        "text": "Maintained the dashboards we used to track pod health after the settlement service deployed.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-01-08",
+        "text": "Operated Kubernetes in a bank using manual Helm upgrades. Exploring Argo CD in a home lab.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-01-09",
+        "text": "I run the Argo CD deployment process for our card authorization clusters, including deciding when to revert a Kubernetes release.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-01-10",
+        "text": "Reviewed the payment team's Kubernetes manifests and checked Argo CD sync status during incidents.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-01-11",
+        "text": "Built sync hooks and health checks for a processor's Argo CD releases to Kubernetes under the direction of the release manager.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-01-12",
+        "text": "The platform group handled Argo CD. My responsibility was testing refund calculations in Java.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-02",
+    "family": "retail-planning",
+    "brief": "Who has led demand forecasting in Anaplan? Grocery experience would be a plus.",
+    "rows": [
+      {
+        "id": "transfer-02-01",
+        "text": "Created the Anaplan modules for fresh produce demand and tuned the baseline for the forecast manager.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-02-02",
+        "text": "Partnered with a demand forecasting lead who worked in Anaplan. I negotiated supplier terms.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-02-03",
+        "text": "Took over the Anaplan forecasting cycle at a food market chain and cut excess orders by revising how we predict holiday demand.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-02-04",
+        "text": "Booked rooms and coordinated travel for an Anaplan forecasting workshop.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-02-05",
+        "text": "Entered weekly category adjustments in Anaplan and flagged unusual demand to our grocery planners.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-02-06",
+        "text": "Built and backtested demand forecasts in Anaplan for bakery and dairy as part of a three-person planning team.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-02-07",
+        "text": "Ran the weekly demand meeting for a grocer using Excel. Used Anaplan only to submit budgets.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-02-08",
+        "text": "No hands-on forecasting yet. My current grocery role focuses on checkout operations.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-02-09",
+        "text": "Prepared point-of-sale extracts for the retailer's Anaplan forecast.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-02-10",
+        "text": "Forecasting lead for chilled foods. I designed our Anaplan demand model and sign off on store forecasts every Friday.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-02-11",
+        "text": "Owned the Anaplan demand forecast for a chain of shoe stores, including seasonal launch volumes.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-02-12",
+        "text": "Responsible for unit demand planning across 80 supermarkets, with final approval of the forecast I maintain in Anaplan.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "transfer-03",
+    "family": "architectural-design",
+    "brief": "We need someone to take charge of clash detection in Navisworks. We'd especially value experience coordinating hospital construction, where changes in one trade can affect a whole floor.",
+    "rows": [
+      {
+        "id": "transfer-03-01",
+        "text": "Managed construction logistics at a clinic. Navisworks was listed in the client's software inventory.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-03-02",
+        "text": "Ran office fit-out clash checks in Solibri and completed introductory Navisworks training.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-03-03",
+        "text": "Set up and ran Navisworks tests for the plumbing coordinator on a new inpatient wing.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-03-04",
+        "text": "Joined model reviews and used Navisworks to inspect proposed routes for hospital pipework.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-03-05",
+        "text": "Corrected duct runs in Revit based on Navisworks clash reports from the hospital design team.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-03-06",
+        "text": "Wrote the clash test matrix and executed Navisworks checks for a hospital retrofit. A senior BIM manager reviewed my findings.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-03-07",
+        "text": "Would love to learn Navisworks clash detection once I move from surveying into BIM.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-03-08",
+        "text": "In charge of Navisworks clash detection and trade reviews for two airport terminals.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-03-09",
+        "text": "Led weekly coordination for a children's hospital build, setting Navisworks clash rules and assigning each conflict to a trade.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-03-10",
+        "text": "As BIM coordinator for a regional hospital expansion, I was responsible for finding and resolving service collisions using Navisworks.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-03-11",
+        "text": "Owned interference checks on a surgical tower, combining models in Navisworks and tracking clashes through closure.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-03-12",
+        "text": "The hospital hired a consultant to do all Navisworks clash detection. I managed invoices.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-04",
+    "family": "audio-post",
+    "brief": "Podcast dialogue cleanup lead using iZotope RX",
+    "rows": [
+      {
+        "id": "transfer-04-01",
+        "text": "Applied RX mouth de-click and spectral repair to remote podcast interviews, following notes from the dialogue lead.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-04-02",
+        "text": "As the sole post engineer on a daily news podcast, I restored every guest recording in iZotope RX before mastering.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-04-03",
+        "text": "Delivered cleaned voice tracks in iZotope RX on 40 podcast episodes under a supervising sound editor.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-04-04",
+        "text": "Led dialogue repair for documentary films using iZotope RX, from location tracks to the final mix.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-04-05",
+        "text": "Cleaned up interview audio in Audacity and took an evening course on RX.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-04-06",
+        "text": "Final say on the spoken-word edit for three narrative podcasts. I ran all the repair passes myself in RX.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-04-07",
+        "text": "Recorded interviews and marked sections for our podcast editor to repair in RX.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-04-08",
+        "text": "Owned dialogue restoration for a weekly podcast, using iZotope RX to remove clicks, hum and clothing noise.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-04-09",
+        "text": "Mixed podcast theme music and used RX to remove noise from a guitar recording.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-04-10",
+        "text": "Interested in podcast production and hoping to try iZotope RX for the first time.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-04-11",
+        "text": "Reviewed iZotope RX pricing for a studio equipment reseller.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-04-12",
+        "text": "Hired an editor to clean up interviews with iZotope RX while I wrote episode scripts.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-05",
+    "family": "geospatial",
+    "brief": "I'm looking for a GIS lead who has been responsible for flood mapping with ArcGIS Pro. Municipal planning work is ideal.",
+    "rows": [
+      {
+        "id": "transfer-05-01",
+        "text": "Maintained parcel boundaries in ArcGIS Pro for a city that publishes flood maps.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-05-02",
+        "text": "I oversee flood hazard cartography for three towns and maintain their zoning overlays in ArcGIS Pro.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-05-03",
+        "text": "Directed the city planning office's flood mapping program, producing inundation layers in ArcGIS Pro and approving public map updates.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-05-04",
+        "text": "Translated a city brochure describing the ArcGIS Pro flood mapping project.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-05-05",
+        "text": "Applying to a flood mapping internship to get my first GIS experience.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-05-06",
+        "text": "Digitized historic flood limits and built ArcGIS Pro map layouts for the municipal GIS supervisor.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-05-07",
+        "text": "Took responsibility for mapping stormwater flooding in ArcGIS Pro for the city's comprehensive plan, from elevation data to council exhibits.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-05-08",
+        "text": "Managed floodplain mapping in ArcGIS Pro for an agricultural insurer.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-05-09",
+        "text": "Our county's GIS lead handled flood mapping with ArcGIS Pro. I processed parking permits.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-05-10",
+        "text": "Used the municipal flood map to evaluate permit applications and opened the source layers in ArcGIS Pro.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-05-11",
+        "text": "Mapped flood zones in QGIS for a watershed charity. Familiar with basic ArcGIS Pro navigation.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-05-12",
+        "text": "Generated and checked flood extent polygons in ArcGIS Pro for the town planner's annual hazard map.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "transfer-06",
+    "family": "supply-quality",
+    "brief": "Supplier corrective actions owner, 8D method, automotive preferred",
+    "rows": [
+      {
+        "id": "transfer-06-01",
+        "text": "Tracked overdue supplier fixes for a car parts distributor and sent reminders about open 8D forms.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-06-02",
+        "text": "Reviewed incoming 8D reports for missing attachments before routing them to our automotive quality engineer.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-06-03",
+        "text": "Owned the supplier corrective action process for an automotive electronics line, enforcing the eight disciplines approach on every escalation.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-06-04",
+        "text": "My counterpart handled supplier 8Ds and all corrective actions. I managed the production schedule.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-06-05",
+        "text": "At a vehicle assembly plant I opened supplier corrective actions, chaired 8D reviews and authorized closure after verification.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-06-06",
+        "text": "Performed root cause analysis and validated fixes for supplier 8Ds on automotive wiring under the supplier quality lead.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-06-07",
+        "text": "Responsible for supplier defect resolution at a brake parts maker. I drove each 8D from containment to sign-off.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-06-08",
+        "text": "I have yet to work with suppliers or use 8D outside reading the handbook.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-06-09",
+        "text": "Recruiting quality engineers with experience owning automotive supplier corrective actions through 8D.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-06-10",
+        "text": "Drafted 8D responses and coordinated corrective action trials with suppliers for our automotive seating team.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-06-11",
+        "text": "Led supplier corrective actions using 8D at an appliance manufacturer.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-06-12",
+        "text": "Participated in internal 8D sessions on paint defects at a car factory.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-07",
+    "family": "education",
+    "brief": "Find me someone who has owned the design of accessible courses using Articulate Storyline. We'd prefer a university background and a track record of taking courses all the way to release.",
+    "rows": [
+      {
+        "id": "transfer-07-01",
+        "text": "Authored keyboard-friendly exercises and audio descriptions in Storyline under a university instructional designer.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-07-02",
+        "text": "Built accessible Storyline interactions for six university courses, using focus order and captions specified by the design lead.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-07-03",
+        "text": "Planning to move into accessible course design once I learn Storyline.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-07-04",
+        "text": "As lead designer for a university's online programs I built accessible Storyline courses and signed off on keyboard and screen reader testing before publication.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-07-05",
+        "text": "Took charge of accessible course production at a state university, from Storyline prototypes to publishing the tested modules in the LMS.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-07-06",
+        "text": "Handled license purchases for the university's Articulate Storyline accessibility project.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-07-07",
+        "text": "Authored university lecture slides and exported accessible PDFs for the e-learning team.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-07-08",
+        "text": "I owned the design and release of our university's accessible lab safety course, including building the alternative interactions in Storyline.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-07-09",
+        "text": "Used Storyline to change quiz wording on existing courses. Completed a webinar on inclusive design.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-07-10",
+        "text": "Our vendor owned accessibility and course development in Articulate Storyline. I booked faculty interviews.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-07-11",
+        "text": "Tested campus Storyline courses with a screen reader and filed accessibility defects for the authors.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-07-12",
+        "text": "Responsible for creating and launching accessible onboarding courses in Articulate Storyline for a hotel chain.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "transfer-08",
+    "family": "subscription-growth",
+    "brief": "Lead churn prediction with XGBoost for a subscription business",
+    "rows": [
+      {
+        "id": "transfer-08-01",
+        "text": "Pulled cancellation labels for the data science team and reviewed the churn model's false positives.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-08-02",
+        "text": "Led development and production monitoring of an XGBoost renewal risk model for a paid newsletter.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-08-03",
+        "text": "Accountable for the XGBoost model predicting which customers would stop shopping at a nonmembership retailer.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-08-04",
+        "text": "Implemented XGBoost training and cross-validation for a streaming churn model under a staff scientist.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-08-05",
+        "text": "I would like to try XGBoost on a subscription churn data set for my next portfolio project.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-08-06",
+        "text": "Directed the churn modeling effort at a subscription software company, selecting XGBoost and owning validation through deployment.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-08-07",
+        "text": "Ran retention campaigns based on scores from a vendor's XGBoost churn predictor.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-08-08",
+        "text": "Another scientist built the XGBoost churn model. I presented the monthly subscriber counts.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-08-09",
+        "text": "Owned subscriber churn prediction for a meal kit service. I trained the XGBoost model and set the retraining schedule.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-08-10",
+        "text": "Used XGBoost to forecast subscription revenue and supplied features to the churn team.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-08-11",
+        "text": "Tuned XGBoost and calibrated cancellation probabilities for monthly subscribers as a member of the modeling team.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-08-12",
+        "text": "Advertised a webinar on churn prediction with XGBoost for software subscribers.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-09",
+    "family": "industrial-maintenance",
+    "brief": "We're hiring for a mill and need someone who has run a vibration analysis program for rotating equipment. Pulp and paper would be the most relevant setting.",
+    "rows": [
+      {
+        "id": "transfer-09-01",
+        "text": "Managed vibration analysis at a pulp mill, setting survey routes for motors and pumps and issuing bearing repair recommendations.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-09-02",
+        "text": "Worked on rotating equipment alignment at a packaging plant and shadowed the vibration technician.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-09-03",
+        "text": "The maintenance contractor ran vibration analysis on rotating equipment. I covered shift staffing.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-09-04",
+        "text": "Scheduled pump repairs from vibration reports at a paper plant.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-09-05",
+        "text": "Analyzed vibration spectra on paper machine rolls and diagnosed imbalance for the program manager.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-09-06",
+        "text": "Set up and led a vibration monitoring and analysis program for refinery compressors.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-09-07",
+        "text": "Collected monthly vibration readings on paper mill pumps for a reliability specialist.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-09-08",
+        "text": "Owned the paper mill's rotating equipment vibration program, including alarm limits and follow-up on fan and gearbox faults.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-09-09",
+        "text": "Performed spectrum analysis and documented bearing faults for the lead analyst at a tissue mill.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-09-10",
+        "text": "Sold vibration analysis contracts to pulp mills without doing equipment diagnostics.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-09-11",
+        "text": "Seeking training in vibration analysis before applying for my first industrial maintenance role.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-09-12",
+        "text": "Reliability lead for a newsprint plant. I ran our vibration surveys and analysis for rotating machinery and decided which problems needed intervention.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "transfer-10",
+    "family": "museum-collections",
+    "brief": "Museum collection digitization lead using CollectionSpace",
+    "rows": [
+      {
+        "id": "transfer-10-01",
+        "text": "Scanned photographs and created linked CollectionSpace records according to the museum digitization manager's checklist.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-10-02",
+        "text": "Trained docents to search our digitized museum collection using CollectionSpace.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-10-03",
+        "text": "I directed a local history museum's digitization effort, setting capture standards and managing publication of digital records in CollectionSpace.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-10-04",
+        "text": "Converted catalog cards to structured records and uploaded object images in CollectionSpace on the museum project team.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-10-05",
+        "text": "Ran an archive digitization project in CollectionSpace for a private design studio.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-10-06",
+        "text": "Looked up accession numbers in CollectionSpace while preparing museum objects for photography.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-10-07",
+        "text": "Owned the move from paper object cards to digital CollectionSpace records for our science museum, including image matching and final review.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-10-08",
+        "text": "Photographed artifacts for a museum digitization pilot. The registrar handled the collection database.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-10-09",
+        "text": "As collections manager at an art museum I led digitization of the print holdings and supervised all imports into CollectionSpace.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-10-10",
+        "text": "Hoping to learn CollectionSpace and break into museum digitization after graduation.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-10-11",
+        "text": "A museum partner led the CollectionSpace digitization project. I arranged the opening reception.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-10-12",
+        "text": "Negotiated office space for a museum that was recruiting a CollectionSpace digitization lead.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-11",
+    "family": "product-research",
+    "brief": "Can you find a researcher who has led moderated usability testing in UserZoom? Our product is an online banking app, so that context would help.",
+    "rows": [
+      {
+        "id": "transfer-11-01",
+        "text": "Facilitated remote UserZoom usability interviews on a bank's loan application using the lead researcher's script.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-11-02",
+        "text": "Led live usability tests in UserZoom for an online travel booking service.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-11-03",
+        "text": "Ran unmoderated UserZoom tests on bank account setup and observed a live study.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-11-04",
+        "text": "Owned moderated usability studies for mobile banking in UserZoom, writing tasks, facilitating calls and presenting design changes.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-11-05",
+        "text": "I'd like to gain my first experience moderating usability tests in UserZoom.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-11-06",
+        "text": "Led the digital banking team's usability program. I ran moderated UserZoom studies on bill pay and account recovery.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-11-07",
+        "text": "Moderated ten UserZoom sessions on a banking app and coded task failures for the study director.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-11-08",
+        "text": "Recruited online banking customers and scheduled their moderated UserZoom sessions.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-11-09",
+        "text": "The research team conducted moderated UserZoom tests while I implemented the new bank transfer screen.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-11-10",
+        "text": "Planned and led live UserZoom task tests for a credit union's online banking portal and owned the findings report.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-11-11",
+        "text": "Analyzed session recordings from the UserZoom mobile banking study for common navigation issues.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-11-12",
+        "text": "Reviewed procurement terms for the bank's UserZoom subscription.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-12",
+    "family": "energy-engineering",
+    "brief": "Solar yield modeling owner with PVsyst, preferably utility scale",
+    "rows": [
+      {
+        "id": "transfer-12-01",
+        "text": "Modeled clipping and soiling losses in PVsyst and delivered annual yield scenarios to the project lead for a utility plant.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-12-02",
+        "text": "We outsourced all PVsyst yield modeling. I coordinated land leases for solar farms.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-12-03",
+        "text": "Collected weather files and module specifications for the utility project's PVsyst analyst.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-12-04",
+        "text": "Led PVsyst production modeling on a portfolio of utility-scale solar farms and signed off on the energy estimates.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-12-05",
+        "text": "Accountable for yield forecasts on two grid-scale photovoltaic plants. I built the models in PVsyst and defended loss assumptions.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-12-06",
+        "text": "My team recruited a utility solar yield modeling lead with PVsyst expertise.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-12-07",
+        "text": "Built shading scenes and ran PVsyst energy simulations for a senior engineer on several 100 MW sites.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-12-08",
+        "text": "Designed site layouts for solar farms in CAD and checked the footprints against PVsyst sketches.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-12-09",
+        "text": "As principal analyst for a 250 MW solar project, I ran PVsyst simulations and approved the final generation forecast.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-12-10",
+        "text": "Owned all PVsyst yield calculations for residential rooftop systems.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-12-11",
+        "text": "Reviewed annual yield reports exported from PVsyst when comparing utility solar bids.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-12-12",
+        "text": "Looking to take a PVsyst course before moving into solar yield modeling.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-13",
+    "family": "financial-operations",
+    "brief": "Our team is trying to speed up the monthly close. I want someone who has owned account reconciliations using BlackLine, ideally for a hotel group.",
+    "rows": [
+      {
+        "id": "transfer-13-01",
+        "text": "Keen to start using BlackLine for account reconciliation after completing my accounting diploma.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-13-02",
+        "text": "Owned monthly balance sheet reconciliations in BlackLine across nine hotels, resolving exceptions before the controller closed the books.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-13-03",
+        "text": "Reviewed the aging of open BlackLine items when planning hotel audits.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-13-04",
+        "text": "As accounting lead for a resort chain, I managed BlackLine account reconciliations from import through month-end certification.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-13-05",
+        "text": "The hotel controller used BlackLine for reconciliations. I worked the front desk and handled bookings.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-13-06",
+        "text": "Coordinated the month-end calendar and chased missing BlackLine approvals at a hotel operator.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-13-07",
+        "text": "Ran monthly account reconciliations in BlackLine for a regional freight company.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-13-08",
+        "text": "Prepared and matched hotel cash accounts in BlackLine each month for review by the reconciliation manager.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-13-09",
+        "text": "Investigated ledger differences and completed BlackLine reconciliations for three properties under the hotel group's close lead.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-13-10",
+        "text": "Reconciled room revenue in spreadsheets at a resort. Only used BlackLine to look up journal references.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-13-11",
+        "text": "Gathered folios and bank statements for the hotel group's monthly BlackLine reconciliations.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-13-12",
+        "text": "Wrote sales copy for a BlackLine partner targeting hotel accounting teams.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-14",
+    "family": "textile-development",
+    "brief": "3D garment fitting lead in CLO, sportswear a plus",
+    "rows": [
+      {
+        "id": "transfer-14-01",
+        "text": "Led virtual fitting in CLO for our training apparel line, adjusting patterns and approving each size run.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-14-02",
+        "text": "Simulated fit and revised sleeve patterns in CLO for a sportswear designer who directed fittings.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-14-03",
+        "text": "My colleague ran 3D garment fittings in CLO. I bought fabric for the athletic collection.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-14-04",
+        "text": "Built fabric swatches in CLO for an activewear team and attended digital fit reviews.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-14-05",
+        "text": "Hoping to move into virtual garment fitting once I've learned CLO.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-14-06",
+        "text": "Performed CLO fit checks on running shorts and documented strain issues for the lead patternmaker.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-14-07",
+        "text": "Translated a CLO training announcement for an athletic clothing client.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-14-08",
+        "text": "Led physical fittings for a sportswear brand and viewed CLO renders supplied by the factory.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-14-09",
+        "text": "Responsible for all 3D fit sessions on cycling jerseys. I set up the avatars in CLO and determined pattern changes.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-14-10",
+        "text": "Managed digital garment fittings in CLO for a bridal studio.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-14-11",
+        "text": "Made avatar adjustments and tested compression top fit in CLO in support of our senior technical designer.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-14-12",
+        "text": "I owned the CLO fit process for a swimwear label, from the first virtual sample to final pattern approval.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "transfer-15",
+    "family": "water-utilities",
+    "brief": "Please look for a person who has taken responsibility for modeling water distribution networks in EPANET. Experience working directly for a public utility would be useful.",
+    "rows": [
+      {
+        "id": "transfer-15-01",
+        "text": "Surveyed valves and hydrants for the water department's EPANET model.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-15-02",
+        "text": "As modeling manager at a municipal utility, I maintained the EPANET distribution model and approved network capacity studies.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-15-03",
+        "text": "Would like to get practical experience modeling distribution networks in EPANET.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-15-04",
+        "text": "Owned our public water authority's hydraulic network model, using EPANET to test demand growth and pipe upgrades.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-15-05",
+        "text": "Set up demand patterns and calibrated pressures in EPANET for the public utility's network modeling supervisor.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-15-06",
+        "text": "Maintained the city's water network map and supplied pipe lengths to our hydraulic modeler.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-15-07",
+        "text": "Constructed pipe networks and ran EPANET pressure simulations as a junior modeler at a city utility.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-15-08",
+        "text": "The city's EPANET model was entirely the consultant's work. I answered water billing questions.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-15-09",
+        "text": "Organized public notices about the utility's EPANET distribution modeling contract.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-15-10",
+        "text": "Staffed an EPANET workshop registration desk at a water industry event.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-15-11",
+        "text": "Ran the EPANET modeling effort for a private industrial campus's potable water system.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-15-12",
+        "text": "Used EPANET results to prioritize water main renewals for the public works office.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-16",
+    "family": "customer-support",
+    "brief": "Zendesk Help Center knowledge base owner for SaaS",
+    "rows": [
+      {
+        "id": "transfer-16-01",
+        "text": "As sole support writer for a hosted analytics platform, I built and maintained the entire Zendesk Help Center.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-16-02",
+        "text": "Administered Zendesk ticket queues at a SaaS firm and shared search reports with the knowledge base team.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-16-03",
+        "text": "Seeking my first Zendesk Help Center role after years in warehouse operations.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-16-04",
+        "text": "Restructured categories and rewrote installation guides for our cloud service in Zendesk Help Center as part of a migration team.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-16-05",
+        "text": "Our SaaS knowledge base was managed in Zendesk by a separate content group. I worked in payroll.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-16-06",
+        "text": "Translated selected articles from the SaaS knowledge base and sent them back to the Zendesk editor.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-16-07",
+        "text": "Wrote and published troubleshooting articles in Zendesk Help Center under the SaaS documentation manager.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-16-08",
+        "text": "I manage our software subscription support library in Zendesk Help Center, setting article standards and approving all releases.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-16-09",
+        "text": "Took responsibility for editorial planning and upkeep of the Zendesk Help Center at a subscription software startup.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-16-10",
+        "text": "Owned the Zendesk Help Center knowledge base for a furniture retailer.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-16-11",
+        "text": "Led knowledge management for a cloud invoicing product. I ran its Zendesk Help Center and decided what to publish and retire.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-16-12",
+        "text": "Linked users to Help Center articles from Zendesk tickets and flagged outdated SaaS instructions.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-17",
+    "family": "sustainability",
+    "brief": "We want a lead for product life cycle assessments using openLCA. Packaging is our main focus, particularly comparisons of alternative materials.",
+    "rows": [
+      {
+        "id": "transfer-17-01",
+        "text": "Read openLCA impact summaries while preparing sustainability disclosures for a packaging company.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-17-02",
+        "text": "Built the openLCA inventory and calculated impacts for several pouch designs under a senior sustainability analyst.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-17-03",
+        "text": "Collected supplier energy data for a packaging LCA and checked inventory units in openLCA.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-17-04",
+        "text": "Directed comparative life cycle assessments of beverage cartons and bottles in openLCA and signed off on the conclusions.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-17-05",
+        "text": "Worked on packaging recyclability testing and provided material weights to our LCA analysts.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-17-06",
+        "text": "Modeled paper and plastic packaging scenarios in openLCA and performed sensitivity checks for the assessment lead.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-17-07",
+        "text": "Hoping to study life cycle assessment and learn openLCA in my next role.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-17-08",
+        "text": "Scheduled an interview with the openLCA specialist leading a packaging study.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-17-09",
+        "text": "A specialist performed the packaging life cycle assessments in openLCA. I handled conference logistics.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-17-10",
+        "text": "Ran packaging footprint calculations in a spreadsheet and attended an introductory openLCA session.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-17-11",
+        "text": "Led product life cycle assessments in openLCA for a line of office chairs.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-17-12",
+        "text": "Owned product LCAs for shipping materials, setting system boundaries and modeling each alternative in openLCA.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "transfer-18",
+    "family": "event-production",
+    "brief": "Live switching lead on a Blackmagic ATEM for sports broadcasts",
+    "rows": [
+      {
+        "id": "transfer-18-01",
+        "text": "Reported on sponsorship deals for a sports channel using Blackmagic ATEM equipment.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-18-02",
+        "text": "The producer hired an ATEM switching lead for our sports broadcasts. I negotiated venue access.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-18-03",
+        "text": "Eager to try live sports switching on a Blackmagic ATEM for the first time.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-18-04",
+        "text": "I directed live race coverage and personally switched the program feed on a Blackmagic ATEM.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-18-05",
+        "text": "Responsible for live cuts on a college basketball broadcast, directing the switch crew and operating a Blackmagic ATEM.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-18-06",
+        "text": "Ran a sideline camera and followed instructions from the ATEM operator during live matches.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-18-07",
+        "text": "Cut between cameras on an ATEM for the second half of games under the technical director's supervision.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-18-08",
+        "text": "Set up camera inputs and monitored the multiview on the sports truck's ATEM.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-18-09",
+        "text": "As sole vision mixer for a hockey stream I called and executed the live switches on an ATEM.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-18-10",
+        "text": "Led live switching on a Blackmagic ATEM for concert webcasts.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-18-11",
+        "text": "Covered ATEM vision mixing shifts for the lead switcher on regional tennis broadcasts.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-18-12",
+        "text": "Operated the ATEM replay and camera transitions for a soccer feed, taking cues from the switch lead.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "transfer-19",
+    "family": "operations-research",
+    "brief": "We're looking for someone to own vehicle routing optimization with OR-Tools. Last-mile parcel delivery experience is preferred because our routes change every morning.",
+    "rows": [
+      {
+        "id": "transfer-19-01",
+        "text": "I plan to learn OR-Tools by tackling a vehicle routing example this summer.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-19-02",
+        "text": "Implemented time windows and capacity constraints in the parcel route optimizer using OR-Tools under a senior engineer.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-19-03",
+        "text": "Owned vehicle routing with OR-Tools for a school bus operator.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-19-04",
+        "text": "Dispatched vans using routes from the last-mile team's OR-Tools application.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-19-05",
+        "text": "Supplied package dimensions and cleaned address data for the OR-Tools routing team.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-19-06",
+        "text": "The routing team used OR-Tools for parcel deliveries. I managed office facilities.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-19-07",
+        "text": "Led last-mile routing optimization for a courier company, maintaining the OR-Tools solver and deciding which constraints to enforce.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-19-08",
+        "text": "Coded and tested a new OR-Tools route cost function for the delivery optimization manager.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-19-09",
+        "text": "Accountable for the courier fleet's route planning algorithm. I built it on OR-Tools and tuned it for daily home deliveries.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-19-10",
+        "text": "Arranged a recruiting event for last-mile companies seeking OR-Tools optimization specialists.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-19-11",
+        "text": "Used OR-Tools for warehouse staffing and helped estimate driver travel times.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-19-12",
+        "text": "I ran the daily parcel delivery optimization process, building routes in OR-Tools and taking responsibility for solver performance.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "transfer-20",
+    "family": "editorial",
+    "brief": "Own technical API docs using OpenAPI, ideally developer tools",
+    "rows": [
+      {
+        "id": "transfer-20-01",
+        "text": "Documented authentication and pagination in the OpenAPI source for our SDK team's reference site.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-20-02",
+        "text": "Led API documentation for a build automation service. I maintained the OpenAPI descriptions and approved each reference release.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-20-03",
+        "text": "Ran the API reference program for a testing platform, defining OpenAPI authoring standards and signing off on documentation updates.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-20-04",
+        "text": "Owned the OpenAPI documentation for a hotel reservation API.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-20-05",
+        "text": "As sole docs maintainer for a debugging toolkit, I wrote and published the API reference from our OpenAPI definitions.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-20-06",
+        "text": "Interested in learning how to write API docs using OpenAPI.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-20-07",
+        "text": "Reviewed generated API documentation in a developer tools beta and reported missing fields.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-20-08",
+        "text": "Managed tutorials for a developer tool and linked to the OpenAPI reference maintained by engineering.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-20-09",
+        "text": "Consumed OpenAPI specs to build client libraries and filed issues about incorrect examples.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-20-10",
+        "text": "Proofread API reference pages generated from OpenAPI files for a developer platform.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-20-11",
+        "text": "Our technical writer owned the OpenAPI docs. I sold developer tool subscriptions.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-20-12",
+        "text": "Authored endpoint examples and error descriptions in OpenAPI for a code hosting API under the documentation lead.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "transfer-21",
+    "family": "urban-transport",
+    "brief": "Find a lead for microsimulation of road traffic using PTV Vissim. Ideally they have done this for a city transportation department.",
+    "rows": [
+      {
+        "id": "transfer-21-01",
+        "text": "Managed PTV Vissim traffic modeling for a private shopping center development.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-21-02",
+        "text": "Ran multiple Vissim traffic scenarios and compared queue lengths for a city engineering project under the model lead.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-21-03",
+        "text": "Hoping to work on road traffic microsimulation once I can get access to PTV Vissim.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-21-04",
+        "text": "Wrote a news story about the city's use of PTV Vissim to simulate traffic.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-21-05",
+        "text": "The city's traffic consultant ran all Vissim microsimulation. I maintained the public meeting calendar.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-21-06",
+        "text": "Led traffic microsimulation for the municipal transportation office, building Vissim models and approving signal timing scenarios.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-21-07",
+        "text": "Interpreted Vissim simulation outputs in a city bus priority evaluation.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-21-08",
+        "text": "Counted turning movements to support the city department's Vissim model.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-21-09",
+        "text": "Took charge of the city transportation department's road network simulations in PTV Vissim, including calibration and model acceptance.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-21-10",
+        "text": "Coded intersections and calibrated traffic volumes in PTV Vissim as part of a city transportation simulation team.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-21-11",
+        "text": "I oversee microsimulation of downtown traffic in Vissim on behalf of the city transport office and certify all model changes.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-21-12",
+        "text": "Processed the city transportation department's annual Vissim software renewal.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-22",
+    "family": "workforce-learning",
+    "brief": "Facilitate and own incident reviews using the five whys technique, ideally in warehouse operations.",
+    "rows": [
+      {
+        "id": "transfer-22-01",
+        "text": "Looking forward to my first chance to participate in a five whys incident review.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-22-02",
+        "text": "Responsible for the full warehouse incident review process, from interviewing shift leads to facilitating five whys sessions.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-22-03",
+        "text": "Facilitated the five whys portion of warehouse incident reviews under the operations manager.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-22-04",
+        "text": "Used the five whys to investigate picking delays and helped gather incident records for the warehouse team.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-22-05",
+        "text": "Co-facilitated five whys reviews after loading dock incidents and documented causes for the warehouse safety lead.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-22-06",
+        "text": "Ran five whys interviews and drafted findings for the manager responsible for distribution center incident reviews.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-22-07",
+        "text": "I chaired all incident debriefs for fulfillment operations and used the five whys to guide each investigation.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-22-08",
+        "text": "Attended warehouse incident meetings and took notes while the supervisor walked through the five whys.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-22-09",
+        "text": "Compiled warehouse incident timelines and tracked actions after five whys workshops.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-22-10",
+        "text": "Led incident reviews using five whys for a hotel operations group.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-22-11",
+        "text": "Our safety manager led five whys incident reviews. I ordered office supplies.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-22-12",
+        "text": "Ran incident reviews at two distribution centers, leading five whys discussions and assigning follow-up actions.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "transfer-23",
+    "family": "animation-production",
+    "brief": "Houdini cloth simulation lead for feature films",
+    "rows": [
+      {
+        "id": "transfer-23-01",
+        "text": "Lit feature film scenes using cached Houdini cloth simulations.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-23-02",
+        "text": "Used Houdini for smoke effects on films and completed one cloth tutorial.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-23-03",
+        "text": "Modeled costume geometry for the feature's Houdini cloth artists.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-23-04",
+        "text": "Led Houdini cloth simulation on a series of television commercials.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-23-05",
+        "text": "Rigged digital costumes and helped diagnose issues reported by the Houdini simulation crew.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-23-06",
+        "text": "Simulated fabric motion in Houdini and corrected garment intersections for the feature's lead effects artist.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-23-07",
+        "text": "Built and tuned cloth simulations in Houdini for twenty film shots with feedback from the simulation supervisor.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-23-08",
+        "text": "A Houdini cloth simulation lead joined our film crew. My job was arranging transport.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-23-09",
+        "text": "Supervised cloth effects on an animated feature, creating the Houdini simulation workflow and approving final shots.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-23-10",
+        "text": "Recruited artists for a feature film's Houdini cloth simulation department.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-23-11",
+        "text": "I'd like to try Houdini cloth simulation after completing my first modeling course.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-23-12",
+        "text": "Owned the cloth simulation work on a theatrical film. I set up garment dynamics in Houdini and led shot reviews.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "transfer-24",
+    "family": "food-development",
+    "brief": "Our bakery needs someone who has led sensory testing with triangle tests. Please prioritize people who have actually run the evaluations and made decisions on reformulated baked goods.",
+    "rows": [
+      {
+        "id": "transfer-24-01",
+        "text": "Served as a panelist in triangle tests comparing two versions of a sandwich loaf.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-24-02",
+        "text": "Designed packaging for a bakery that advertised its triangle testing program.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-24-03",
+        "text": "The bakery's sensory team conducted triangle tests. My role was managing deliveries.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-24-04",
+        "text": "Owned our bread tasting program and used triangle tests to decide whether changes to the flour blend were acceptable.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-24-05",
+        "text": "Responsible for sensory testing at a juice producer, leading triangle tests and approving formula changes.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-24-06",
+        "text": "Interested in learning how to run triangle tests in a bakery setting.",
+        "grade": 0
+      },
+      {
+        "id": "transfer-24-07",
+        "text": "Coded cake samples and randomized plates for the bakery's sensory lead.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-24-08",
+        "text": "Ran blind triangle test sessions for a cookie reformulation and calculated results for the sensory manager.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-24-09",
+        "text": "Administered triangle tests on reduced-sugar muffins and analyzed responses under a product developer.",
+        "grade": 2
+      },
+      {
+        "id": "transfer-24-10",
+        "text": "Led consumer preference surveys for baked goods and observed a triangle test demonstration.",
+        "grade": 1
+      },
+      {
+        "id": "transfer-24-11",
+        "text": "I directed the pastry development team's triangle tests and made the final call on replacing ingredients based on sensory results.",
+        "grade": 3
+      },
+      {
+        "id": "transfer-24-12",
+        "text": "Led sensory evaluation for a commercial bakery, designing triangle tests and deciding which reformulations could go into production.",
+        "grade": 3
+      }
+    ]
+  }
+]

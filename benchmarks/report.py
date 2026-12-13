@@ -108,7 +108,42 @@ def _methods(summary):
     </section>"""
 
 
-def render(summary, details, destination):
+def _comparison(summary, studies):
+    columns = [("Generated test", summary)] + [(s["title"], s["summary"]) for s in studies]
+    scores = [{m["key"]: m["ndcg10"] for m in s["models"]} for _, s in columns]
+    labels = {m["key"]: m["label"] for _, s in columns for m in s["models"]}
+    headings = "".join(f'<th scope="col">{escape(title)}<small>{s["counts"]["test"]} briefs · '
+                       f'{s["pool_size"]} passages each</small></th>' for title, s in columns)
+    options = "".join(f'<option>{escape(title)}</option>' for title, _ in columns)
+    rows = []
+    for key, label in labels.items():
+        cells = []
+        for scoreset in scores:
+            if key not in scoreset:
+                cells.append('<td>—</td>')
+                continue
+            value = scoreset[key]
+            score = f'<b class="gain">{value:.4f}</b>' if value == max(scoreset.values()) else f'{value:.4f}'
+            cells.append(f'<td>{score}</td>')
+        rows.append(f'<tr><th scope="row">{escape(label)}</th>{"".join(cells)}</tr>')
+    return f"""
+    <section id="studies">
+      <h2>How well do the results transfer?</h2>
+      <p>Keyword overlap won the first independently written challenge. We then combined keyword matching
+         with the neural model and tested the frozen hybrid on fresh examples. It led that smaller test.
+         All labels are synthetic. No recruiter or competing product supplied scores.</p>
+      <div class="box scroll">
+        <table style="min-width:820px"><thead><tr><th scope="col">nDCG@10</th>{headings}</tr></thead>
+        <tbody>{"".join(rows)}</tbody></table>
+      </div>
+      <p class="note">Compare models within each column. The two smaller studies use separate AI-authored
+        examples. Regression reuses the generated test after results were known. A dash means the model
+        was absent from that run. The strongest score in each column is in bold.</p>
+      <label class="line screen">Explore a study <select id="study">{options}</select></label>
+    </section>"""
+
+
+def render(summary, details, destination, *, studies=None):
     """Write the complete report. All assets and all supplied scores stay in the file."""
     cases = list(details)
     models = summary["models"]
@@ -126,7 +161,10 @@ def render(summary, details, destination):
             if sorted(result["order"]) != order or len(result["scores"]) != pool:
                 raise ValueError(f"Invalid ranking for {case['id']}.")
     # Prevent a passage containing HTML from closing the data script. JS creates text nodes only.
-    data = json.dumps({"summary": summary, "details": cases}, ensure_ascii=False,
+    payload = {"summary": summary, "details": cases}
+    if studies:
+        payload["studies"] = studies
+    data = json.dumps(payload, ensure_ascii=False,
                       allow_nan=False, separators=(",", ":")).replace("<", "\\u003c")
     output = Path(destination)
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -156,6 +194,7 @@ def render(summary, details, destination):
 </div></header>
 <main class="page">
 {_scorecard(summary)}
+{_comparison(summary, studies) if studies else ""}
 {_EXPLORER}
 {_methods(summary)}
 </main>
@@ -241,13 +280,8 @@ _EXPLORER = """
 _SCRIPT = r"""
 'use strict'
 const el = id => document.getElementById(id)
-const {summary, details} = JSON.parse(el('data').textContent)
-const models = summary.models
-const baseline = models[0]
-const choices = models.filter(m => m.key !== baseline.key)
-if (!choices.length) choices.push(baseline)
-const selected = choices.find(m => m.key === summary.champion) || choices[0]
-const titles = [...new Set(details.map(c => c.family))].sort()
+const original = JSON.parse(el('data').textContent)
+let details, baseline, choices, titles
 const n = value => value.toLocaleString('en-US')
 const delta = value => (value > 0 ? '+' : '') + value.toFixed(4)
 const outcome = value => Math.abs(value) < 1e-12 ? 0 : Math.sign(value)
@@ -271,11 +305,27 @@ el('export').onclick = () => {
   a.click()
   setTimeout(() => URL.revokeObjectURL(a.href), 10000)
 }
-options('model', choices.map(m => [m.key,m.label]))
-el('model').value = selected.key
-options('family', [['', 'All families'], ...titles.map(f => [f, f])])
-el('analysis').hidden = choices[0] === baseline
-el('explorer').hidden = false
+function study(data) {
+  details = data.details || original.details.map(c => ({
+    ...c, models: {...c.models, ...data.additions[c.id]}
+  }))
+  baseline = data.summary.models[0]
+  choices = data.summary.models.slice(1)
+  if (!choices.length) choices.push(baseline)
+  titles = [...new Set(details.map(c => c.family))].sort()
+  const focus = data.focus || data.summary.champion
+  options('model', choices.map(m => [m.key,m.label]))
+  el('model').value = (choices.find(m => m.key === focus) || choices[0]).key
+  options('family', [['', 'All families'], ...titles.map(f => [f, f])])
+  el('analysis').hidden = choices[0] === baseline
+  el('explorer').hidden = false
+  el('find').value = ''
+  el('outcome').value = 'all'
+  el('sort').value = 'id'
+  matches = []
+  expanded = false
+  compare()
+}
 
 // Reuse the same comparison across the family chart, distribution and case browser.
 function chart() {
@@ -395,7 +445,11 @@ el('prev').onclick = () => {index--; show()}
 el('next').onclick = () => {index++; show()}
 el('by').onchange = show
 el('more').onclick = () => {expanded = !expanded; show()}
-compare()
+if (original.studies) {
+  const all = [original, ...original.studies]
+  el('study').onchange = () => study(all[el('study').selectedIndex])
+}
+study(original)
 """
 
 # Parent servers can use the same narrow allowlist as the standalone HTML file.

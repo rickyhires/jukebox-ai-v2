@@ -39,7 +39,7 @@ def parser():
     source.add_argument("--query", help="Keywords only. Use a reviewed plan for mandatory conditions.")
     source.add_argument("--project")
     query.add_argument("--version", type=int)
-    query.add_argument("--model", help="clause, trees, linear, lexical or a local training run UUID.")
+    query.add_argument("--model", help="clause, checked, hybrid, trees, linear, lexical or a local training run UUID.")
     query.add_argument("--pool", type=int, default=Budget.pool)
     query.add_argument("--assess", type=int, default=Budget.assess)
     query.add_argument("--display", type=int, default=Budget.display)

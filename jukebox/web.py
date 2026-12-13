@@ -213,7 +213,7 @@ def dispatch(conn, route, data):
     if route == "model-preview":
         brief, passages, key = data["brief"], data["passages"], data["model"]
         validate({"brief": brief})
-        if ((key not in ranking_models.BUNDLED and key not in ("checked", "hybrid")) or not isinstance(passages, list)
+        if (not isinstance(key, str) or (key not in ranking_models.BUNDLED and key not in ("checked", "hybrid")) or not isinstance(passages, list)
                 or not 2 <= len(passages) <= 10
                 or not all(isinstance(t, str) and 0 < len(t.strip()) <= 2000 for t in passages)):
             raise ValueError("Choose a local model and 2 to 10 short excerpts.")
@@ -308,7 +308,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         if report:
             from benchmarks.report import SCRIPT_HASH
-            policy = f"default-src 'none'; style-src 'unsafe-inline'; script-src {SCRIPT_HASH}; "
+            original = "'sha256-iQd2LZPVuPXOMhvYmWGRr7naLNlcEruq0o2rNUSiKII='"
+            policy = f"default-src 'none'; style-src 'unsafe-inline'; script-src {SCRIPT_HASH} {original}; "
         else:
             policy = "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
         self.send_header("Content-Security-Policy", policy +
@@ -321,7 +322,9 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(403, {})
         name = self.path.split("?")[0].lstrip("/") or "index.html"
         if name == "benchmarks/evidence-1":
-            file = ranking_models.RUN / "report.html"
+            file = ranking_models.RUN.parent / "comparison.html"
+            if not file.is_file():
+                file = ranking_models.RUN / "report.html"
             if file.is_file():
                 return self.reply(200, file.read_bytes(), "text/html; charset=utf-8", report=True)
             return self.reply(404, {})
