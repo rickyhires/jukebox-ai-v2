@@ -1,0 +1,16 @@
+person,city,history_complete,tags,contact_allowed,job,title,employer,started,ended,current,evidence,source,observed,body
+P01,Toronto,yes,Python|Kubernetes|Go,yes,P01a,Platform Engineer,Aster,2019-10-01,,yes,E1,P01a,2026-09-30,"Led the production migration to Kubernetes, owned the cutover and rollback plan."
+P02,Toronto,yes,Python|Kubernetes|Java,no,P02a,Site Reliability Engineer,Birch,2020-10-01,,yes,E2,P02a,2026-09-30,Assisted the production Kubernetes migration team and mentored two engineers.
+P03,Toronto,yes,Go|Kubernetes,yes,P03a,Platform Engineer,Cedar,2017-10-01,,yes,E3,P03a,2026-09-30,"Mentored engineers on call. Operates Kubernetes, with no migration ownership stated."
+P04,Toronto,no,Python|Kubernetes,yes,P04a,Platform Engineer,Aster,,,yes,E4,P04a,2026-09-30,Led a production Kubernetes migration. The record supplies no dates.
+P05,Toronto,yes,JavaScript|React,yes,P05a,Frontend Engineer,Birch,2021-10-01,,yes,,,,
+P06,Toronto,yes,Python|SQL,yes,P06a,Data Engineer,Aster,2022-10-01,,yes,,,,
+P06,Toronto,yes,Python|SQL,yes,P06b,Data Engineer,Birch,2021-10-01,2023-10-01,no,,,,
+P07,Ottawa,yes,Python|Kubernetes,yes,P07a,Platform Engineer,Birch,2021-10-01,,yes,E7,P07a,2026-09-30,Led a production Kubernetes migration.
+P08,Toronto,yes,Go|SQL,yes,P08a,Data Engineer,Cedar,2021-04-01,,yes,,,,
+P08,Toronto,yes,Go|SQL,yes,P08b,Platform Engineer,Aster,2018-04-01,2021-04-01,no,,,,
+P09,Vancouver,yes,Java|Kubernetes,yes,P09a,Platform Engineer,Cedar,2019-10-01,,yes,,,,
+P10,Toronto,yes,Python|Go,yes,P10a,Engineering Manager,Aster,2024-10-01,,yes,,,,
+P10,Toronto,yes,Python|Go,yes,P10b,Platform Engineer,Birch,2018-10-01,2024-10-01,no,,,,
+P11,Toronto,yes,CRM|Forecasting,yes,P11a,Account Executive,Birch,2020-10-01,,yes,,,,
+P12,Toronto,yes,Python|Go|Kubernetes,yes,P12a,Platform Engineer,Birch,2022-10-01,,yes,E12,P12a,2026-09-30,Led a production Kubernetes migration.

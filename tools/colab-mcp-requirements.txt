@@ -1,0 +1,2 @@
+# Official googlecolab project at a pinned revision. Separate Python 3.13+ env.
+colab-mcp @ https://codeload.github.com/googlecolab/colab-mcp/zip/b9ab3899e0f1fa493390b1fd6d54aa2e464ecdf1#sha256=e2dc465f144dc48686677c20fca6f881144acf46b4d2c622dc3ef5cd016fbae5

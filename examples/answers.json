@@ -1,0 +1,17 @@
+{
+  "P01": {
+    "grade": 3,
+    "refs": ["P01", "P01a"],
+    "signals": {"Production Kubernetes migration": ["strong", "E1"]}
+  },
+  "P02": {
+    "grade": 2,
+    "refs": ["P02", "P02a"],
+    "signals": {"Production Kubernetes migration": ["partial", "E2"], "Mentoring": ["strong", "E2"]}
+  },
+  "P03": {
+    "grade": 1,
+    "refs": ["P03", "P03a"],
+    "signals": {"Mentoring": ["strong", "E3"]}
+  }
+}

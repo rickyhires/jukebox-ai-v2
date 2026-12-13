@@ -1,0 +1,21 @@
+split,family,query,grade,passage
+train,platform,Led a live production cluster migration,3,Owned the cutover for four production clusters including planning and rollback.
+train,platform,Led a live production cluster migration,2,Assisted the production cluster migration lead and verified rollback.
+train,platform,Led a live production cluster migration,1,Completed a cluster migration course in a training lab.
+train,platform,Led a live production cluster migration,0,Worked only on unrelated front end accessibility fixes.
+train,finance,Owned a monthly financial close,3,Led each monthly accounting close and signed off on all reconciliations.
+train,finance,Owned a monthly financial close,2,Reconciled two accounts to support the monthly close.
+train,finance,Owned a monthly financial close,1,Attended training on closing company accounts.
+train,finance,Owned a monthly financial close,0,Closed inbound support tickets for a logistics firm.
+train,warehouse,Commissioned an automated packing line,3,Directed live acceptance testing and brought a robotic packaging line into service.
+train,warehouse,Commissioned an automated packing line,2,Helped the commissioning team test an automated packing system.
+train,warehouse,Commissioned an automated packing line,1,Studied automation controls in a simulation course.
+train,warehouse,Commissioned an automated packing line,0,Managed bookings for a passenger ferry line.
+validation,design,Conducted customer usability interviews,3,Designed and led twelve interviews with customers about the checkout experience.
+validation,design,Conducted customer usability interviews,2,Co-facilitated two moderated usability sessions for customers.
+validation,design,Conducted customer usability interviews,1,Read the published findings from a customer study.
+validation,design,Conducted customer usability interviews,0,Interviewed applicants for an internal operations position.
+validation,security,Managed application incident response,3,Coordinated engineering response to outages and ran the incident review program.
+validation,security,Managed application incident response,2,Assisted the incident commander with updates during a service outage.
+validation,security,Managed application incident response,1,Completed a tabletop incident response workshop.
+validation,security,Managed application incident response,0,Filed service requests for new office furniture.

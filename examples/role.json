@@ -1,0 +1,22 @@
+{
+  "brief": "Find people currently in the platform family in Toronto with at least five total years of experience. Prioritize people who led a production Kubernetes migration, then people who helped with one. Mentoring is a plus.",
+  "require": {
+    "all": [
+      {"city": ["Toronto"]},
+      {"job": {"when": "current", "titles": ["Platform Engineer", "Site Reliability Engineer"]}},
+      {"min_months": 60}
+    ]
+  },
+  "preferences": [
+    {
+      "name": "Production Kubernetes migration",
+      "context": ["production", "Kubernetes", "migration"],
+      "strong": ["led", "owned the cutover"],
+      "partial": ["assisted", "helped"]
+    },
+    {
+      "name": "Mentoring",
+      "strong": ["mentored", "mentoring"]
+    }
+  ]
+}
