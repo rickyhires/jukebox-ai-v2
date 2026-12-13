@@ -1,0 +1,23 @@
+{
+  "weights": [
+    0.13985249333362654,
+    0.728450305061216,
+    0.1685308182932517,
+    -0.03892379853937204,
+    0.5190472005472779,
+    0.0
+  ],
+  "params": {
+    "steps": 4000,
+    "seed": 314
+  },
+  "seconds": 3.410564099998737,
+  "features": [
+    "term_recall",
+    "term_precision",
+    "prefix_recall",
+    "bigram_recall",
+    "trigram_cosine",
+    "opening_term"
+  ]
+}

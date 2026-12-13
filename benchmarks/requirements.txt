@@ -1,0 +1,4 @@
+# Evaluation only. Clause network training uses PyTorch in Colab.
+numpy==2.5.5
+onnxruntime==1.32.0
+tokenizers==0.23.3
