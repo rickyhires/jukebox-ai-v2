@@ -1,0 +1,1342 @@
+[
+  {
+    "id": "audit-01",
+    "family": "water-utilities",
+    "brief": "Our water district needs someone who has run a leak detection program using acoustic loggers. Experience on rural distribution lines would be ideal.",
+    "rows": [
+      {
+        "id": "audit-01-01",
+        "text": "Replaced batteries on the district's acoustic leak sensors and tested the cellular uploads.",
+        "grade": 1
+      },
+      {
+        "id": "audit-01-02",
+        "text": "No experience with underground leak surveys. I service irrigation timers.",
+        "grade": 0
+      },
+      {
+        "id": "audit-01-03",
+        "text": "Mapped reports of low pressure and calculated unbilled water volumes for a rural cooperative.",
+        "grade": 1
+      },
+      {
+        "id": "audit-01-04",
+        "text": "Our partner handled acoustic leak detection. My contract covered paving after the excavations.",
+        "grade": 0
+      },
+      {
+        "id": "audit-01-05",
+        "text": "Led acoustic logger surveys to find hidden leaks beneath city streets.",
+        "grade": 2
+      },
+      {
+        "id": "audit-01-06",
+        "text": "Installed noise loggers throughout a farm district and isolated suspect spans using the recordings. The network superintendent ran the survey.",
+        "grade": 2
+      },
+      {
+        "id": "audit-01-07",
+        "text": "I distributed invoices for acoustic logging equipment across the district offices.",
+        "grade": 0
+      },
+      {
+        "id": "audit-01-08",
+        "text": "Proposed buying noise loggers for a rural water pilot next year.",
+        "grade": 0
+      },
+      {
+        "id": "audit-01-09",
+        "text": "Managed a plumbing crew tracing leaks inside apartment buildings with dye and pressure gauges.",
+        "grade": 1
+      },
+      {
+        "id": "audit-01-10",
+        "text": "I set the overnight recording schedule and directed follow-up digs for a dozen small villages. Our acoustic sensors picked up leaks well before water surfaced.",
+        "grade": 3
+      },
+      {
+        "id": "audit-01-11",
+        "text": "Monitored sound levels around pumping stations for compliance with local noise ordinances.",
+        "grade": 0
+      },
+      {
+        "id": "audit-01-12",
+        "text": "Took over the county's water loss patrol on remote mains. We left sound recorders on valves and I assigned repair crews after reviewing the traces.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "audit-02",
+    "family": "publishing",
+    "brief": "We're hiring an editor to take a cookbook from manuscript through final proofs, working in InDesign. A background in illustrated regional food titles is a plus.",
+    "rows": [
+      {
+        "id": "audit-02-01",
+        "text": "Checked seafood recipes for consistent measurements at manuscript stage.",
+        "grade": 1
+      },
+      {
+        "id": "audit-02-02",
+        "text": "Ran the entire editorial cycle in InDesign for a set of plain-text meal prep manuals, including recipe testing.",
+        "grade": 2
+      },
+      {
+        "id": "audit-02-03",
+        "text": "I was the accountable editor on two illustrated books about mountain cooking. My work started with the authors' drafts and ended with final corrections in Adobe InDesign.",
+        "grade": 3
+      },
+      {
+        "id": "audit-02-04",
+        "text": "Oversaw all proofs for regional history monographs using PDF annotations.",
+        "grade": 1
+      },
+      {
+        "id": "audit-02-05",
+        "text": "Edited recipes and cleared every InDesign proof for our illustrated street food series under the managing editor.",
+        "grade": 2
+      },
+      {
+        "id": "audit-02-06",
+        "text": "Planning to switch from restaurant work to cookbook publishing after my design course.",
+        "grade": 0
+      },
+      {
+        "id": "audit-02-07",
+        "text": "I handled subscriber refunds for the publisher of a weekly food magazine.",
+        "grade": 0
+      },
+      {
+        "id": "audit-02-08",
+        "text": "Designed InDesign spreads for a restaurant guide. Editors supplied locked text.",
+        "grade": 1
+      },
+      {
+        "id": "audit-02-09",
+        "text": "Negotiated reprint rights for a bestselling series of illustrated cookbooks.",
+        "grade": 0
+      },
+      {
+        "id": "audit-02-10",
+        "text": "Shepherded a photo-rich collection of coastal recipes from raw copy to press approval. I edited directly in the InDesign layouts.",
+        "grade": 3
+      },
+      {
+        "id": "audit-02-11",
+        "text": "Booked chefs for author events and posted launch photos.",
+        "grade": 0
+      },
+      {
+        "id": "audit-02-12",
+        "text": "The cookbook editor next door let me watch an InDesign demo once.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "audit-03",
+    "family": "freight",
+    "brief": "Who has been responsible for optimizing truck routes using OR-Tools? We'd particularly value someone used to refrigerated grocery deliveries.",
+    "rows": [
+      {
+        "id": "audit-03-01",
+        "text": "I drove refrigerated trucks on routes generated by an OR-Tools service.",
+        "grade": 0
+      },
+      {
+        "id": "audit-03-02",
+        "text": "Evaluating whether to learn OR-Tools before applying to a routing team.",
+        "grade": 0
+      },
+      {
+        "id": "audit-03-03",
+        "text": "Supervised refrigerator maintenance for a regional supermarket chain.",
+        "grade": 0
+      },
+      {
+        "id": "audit-03-04",
+        "text": "Planned frozen food deliveries manually from a mileage chart, including backhauls.",
+        "grade": 1
+      },
+      {
+        "id": "audit-03-05",
+        "text": "Configured network routing between grocery warehouses and the central office.",
+        "grade": 0
+      },
+      {
+        "id": "audit-03-06",
+        "text": "Supplied travel time matrices to the team optimizing supermarket truck runs.",
+        "grade": 1
+      },
+      {
+        "id": "audit-03-07",
+        "text": "I set routing policy and built our OR-Tools optimizer for construction material hauls.",
+        "grade": 2
+      },
+      {
+        "id": "audit-03-08",
+        "text": "Used OR-Tools to assign drivers to shifts after routes were fixed.",
+        "grade": 1
+      },
+      {
+        "id": "audit-03-09",
+        "text": "Implemented temperature-specific vehicle constraints and tested new grocery routes in OR-Tools under our operations research lead.",
+        "grade": 2
+      },
+      {
+        "id": "audit-03-10",
+        "text": "Our vendor owned all route planning. I audited their insurance certificates.",
+        "grade": 0
+      },
+      {
+        "id": "audit-03-11",
+        "text": "Dispatch called me when our supermarket runs went sideways. I maintained and improved the OR-Tools solver that sequenced deliveries in our reefer vans.",
+        "grade": 3
+      },
+      {
+        "id": "audit-03-12",
+        "text": "Owned the daily stop optimizer for a chilled produce fleet. I wrote the routing constraints in Google's OR-Tools and tuned the time windows with dispatch.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "audit-04",
+    "family": "museum-care",
+    "brief": "Looking for a conservator who personally directed textile stabilization with hand couching stitches, preferably on historic banners in a museum collection.",
+    "rows": [
+      {
+        "id": "audit-04-01",
+        "text": "Worked from a senior conservator's diagrams to couch torn sections of three historic museum flags onto linen.",
+        "grade": 2
+      },
+      {
+        "id": "audit-04-02",
+        "text": "Textile stabilization was performed offsite. I coordinated courier access to the museum.",
+        "grade": 0
+      },
+      {
+        "id": "audit-04-03",
+        "text": "I dust the exhibit cases and never handle the banners themselves.",
+        "grade": 0
+      },
+      {
+        "id": "audit-04-04",
+        "text": "Led treatment of fragile parade flags in our city museum. I secured loose fibers to backing fabric with spaced couching stitches by hand.",
+        "grade": 3
+      },
+      {
+        "id": "audit-04-05",
+        "text": "Ordered sewing supplies from a list provided by textile conservators.",
+        "grade": 0
+      },
+      {
+        "id": "audit-04-06",
+        "text": "Would love to learn hand couching during a future conservation placement.",
+        "grade": 0
+      },
+      {
+        "id": "audit-04-07",
+        "text": "Created digital banners for the museum's conservation fundraiser.",
+        "grade": 0
+      },
+      {
+        "id": "audit-04-08",
+        "text": "Documented splits in a collection of historic banners and prepared condition reports before treatment.",
+        "grade": 1
+      },
+      {
+        "id": "audit-04-09",
+        "text": "Stitched decorative gold thread onto replica uniforms using couching.",
+        "grade": 1
+      },
+      {
+        "id": "audit-04-10",
+        "text": "The museum entrusted me with its nineteenth-century trade banners. I devised the stabilization plan and couched the damaged silk onto new supports.",
+        "grade": 3
+      },
+      {
+        "id": "audit-04-11",
+        "text": "Directed stabilization of vintage stage costumes using hand couching on areas of weakened embroidery.",
+        "grade": 2
+      },
+      {
+        "id": "audit-04-12",
+        "text": "Built padded mounts for fragile silk in a university archive.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "audit-05",
+    "family": "finance",
+    "brief": "We need a controller who has owned month-end intercompany eliminations in NetSuite. Multiple currencies across subsidiaries are common here.",
+    "rows": [
+      {
+        "id": "audit-05-01",
+        "text": "Signed off on the NetSuite close for six entities with different local currencies. I reconciled reciprocal accounts and posted the elimination journals.",
+        "grade": 3
+      },
+      {
+        "id": "audit-05-02",
+        "text": "I scheduled month-end meetings for the controller who ran NetSuite eliminations.",
+        "grade": 0
+      },
+      {
+        "id": "audit-05-03",
+        "text": "Maintained daily exchange rates and booked foreign currency revaluations at close.",
+        "grade": 1
+      },
+      {
+        "id": "audit-05-04",
+        "text": "My only exposure to intercompany eliminations is a webinar on the calendar.",
+        "grade": 0
+      },
+      {
+        "id": "audit-05-05",
+        "text": "Prepared and posted monthly NetSuite eliminations between foreign subsidiaries for controller review.",
+        "grade": 2
+      },
+      {
+        "id": "audit-05-06",
+        "text": "Eliminated duplicate vendor contacts in NetSuite during migration.",
+        "grade": 0
+      },
+      {
+        "id": "audit-05-07",
+        "text": "Read consolidated ledgers to trace intercompany variances during external audits.",
+        "grade": 1
+      },
+      {
+        "id": "audit-05-08",
+        "text": "Owned the monthly elimination run in NetSuite for four domestic divisions, all reporting in dollars.",
+        "grade": 2
+      },
+      {
+        "id": "audit-05-09",
+        "text": "Sold NetSuite licenses to multinational accounting departments.",
+        "grade": 0
+      },
+      {
+        "id": "audit-05-10",
+        "text": "Ran intercompany close in OneWorld. Eliminating cross-border sales and loans in NetSuite meant resolving exchange differences each month.",
+        "grade": 3
+      },
+      {
+        "id": "audit-05-11",
+        "text": "Matched cross-company invoices in NetSuite and escalated discrepancies to consolidation staff.",
+        "grade": 1
+      },
+      {
+        "id": "audit-05-12",
+        "text": "Translated the finance team's monthly newsletter into three languages.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "audit-06",
+    "family": "sound",
+    "brief": "Find someone who has mixed live shows on a Yamaha CL5 as the lead front-of-house engineer. Touring theatre experience matters most to us.",
+    "rows": [
+      {
+        "id": "audit-06-01",
+        "text": "Principal FOH mixer for a fixed concert hall, running live bands through a Yamaha CL5.",
+        "grade": 2
+      },
+      {
+        "id": "audit-06-02",
+        "text": "Designed the seating layout around the venue's audio booth.",
+        "grade": 0
+      },
+      {
+        "id": "audit-06-03",
+        "text": "Loaded Yamaha CL5 cases onto trucks. The house engineer took it from there.",
+        "grade": 0
+      },
+      {
+        "id": "audit-06-04",
+        "text": "Processed travel reimbursements for touring sound engineers.",
+        "grade": 0
+      },
+      {
+        "id": "audit-06-05",
+        "text": "Took the same CL5 through twenty venues on a touring musical. I called the house mix and rode every vocal cue myself.",
+        "grade": 3
+      },
+      {
+        "id": "audit-06-06",
+        "text": "Front of house manager overseeing ushers and theatre ticket sales.",
+        "grade": 0
+      },
+      {
+        "id": "audit-06-07",
+        "text": "Mixed actor monitors on a CL5 from the wings for a musical tour.",
+        "grade": 1
+      },
+      {
+        "id": "audit-06-08",
+        "text": "Covered the second act at the house console on tour while our lead handled notes. Mixed on a CL5.",
+        "grade": 2
+      },
+      {
+        "id": "audit-06-09",
+        "text": "I have a CL5 mixing workshop booked for the summer.",
+        "grade": 0
+      },
+      {
+        "id": "audit-06-10",
+        "text": "Led audience sound for a repertory company on the road. My desk was a Yamaha CL5, with separate scenes for each act.",
+        "grade": 3
+      },
+      {
+        "id": "audit-06-11",
+        "text": "Mixed recorded theatre performances for broadcast in Pro Tools.",
+        "grade": 1
+      },
+      {
+        "id": "audit-06-12",
+        "text": "Patched inputs and checked radio mics for the touring theatre sound crew.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "audit-07",
+    "family": "energy",
+    "brief": "Our team wants a project lead who has delivered rooftop solar layouts in HelioScope, especially for schools with several buildings.",
+    "rows": [
+      {
+        "id": "audit-07-01",
+        "text": "Taught a course on solar eclipses at several schools.",
+        "grade": 0
+      },
+      {
+        "id": "audit-07-02",
+        "text": "Directed array design for a district's classroom blocks and gym roofs. I used HelioScope to fit modules around skylights and issued the final layouts.",
+        "grade": 3
+      },
+      {
+        "id": "audit-07-03",
+        "text": "Built HelioScope layouts for each roof on a high school campus and revised them against the project lead's comments.",
+        "grade": 2
+      },
+      {
+        "id": "audit-07-04",
+        "text": "Drew residential rooftop panel layouts in AutoCAD as a junior designer.",
+        "grade": 1
+      },
+      {
+        "id": "audit-07-05",
+        "text": "Led design through handoff for a warehouse rooftop array, doing all module placement in HelioScope.",
+        "grade": 2
+      },
+      {
+        "id": "audit-07-06",
+        "text": "Ran annual production estimates on existing HelioScope designs without changing module positions.",
+        "grade": 1
+      },
+      {
+        "id": "audit-07-07",
+        "text": "The consultant delivered HelioScope layouts. I collected the school board's signatures.",
+        "grade": 0
+      },
+      {
+        "id": "audit-07-08",
+        "text": "Managed cleaning schedules for school rooftop solar panels.",
+        "grade": 0
+      },
+      {
+        "id": "audit-07-09",
+        "text": "Surveyed obstructions and roof dimensions for school solar proposals.",
+        "grade": 1
+      },
+      {
+        "id": "audit-07-10",
+        "text": "I owned rooftop PV design across a school campus. My final HelioScope plans covered five separate buildings.",
+        "grade": 3
+      },
+      {
+        "id": "audit-07-11",
+        "text": "Interested in adding solar design to my roofing business.",
+        "grade": 0
+      },
+      {
+        "id": "audit-07-12",
+        "text": "Renewed the design department's HelioScope subscription.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "audit-08",
+    "family": "hospitality",
+    "brief": "We're after a revenue manager who has set room rates using IDeaS G3. Independent hotels with sharp seasonal swings are closest to our business.",
+    "rows": [
+      {
+        "id": "audit-08-01",
+        "text": "Owned nightly rates in IDeaS G3 at an airport chain property with relatively flat demand.",
+        "grade": 2
+      },
+      {
+        "id": "audit-08-02",
+        "text": "Designed a booking page that displays the hotel's published rates.",
+        "grade": 0
+      },
+      {
+        "id": "audit-08-03",
+        "text": "Thinking of moving into hotel pricing once I finish training.",
+        "grade": 0
+      },
+      {
+        "id": "audit-08-04",
+        "text": "Reviewed ideas for a new room service menu.",
+        "grade": 0
+      },
+      {
+        "id": "audit-08-05",
+        "text": "Built IDeaS G3 pickup reports for the pricing analysts.",
+        "grade": 1
+      },
+      {
+        "id": "audit-08-06",
+        "text": "Loaded seasonal rate overrides and tested G3 pricing rules for an independent resort's revenue director.",
+        "grade": 2
+      },
+      {
+        "id": "audit-08-07",
+        "text": "Negotiated group room blocks within a fixed rate card.",
+        "grade": 1
+      },
+      {
+        "id": "audit-08-08",
+        "text": "I approved daily room prices at a privately run ski lodge. Used G3 from IDeaS to balance winter peaks against the quiet spring.",
+        "grade": 3
+      },
+      {
+        "id": "audit-08-09",
+        "text": "Checked guests into rooms at prices set by our G3 revenue manager.",
+        "grade": 0
+      },
+      {
+        "id": "audit-08-10",
+        "text": "Had final say on rates for two independent beach hotels. My morning routine included revising IDeaS G3 recommendations as summer demand changed.",
+        "grade": 3
+      },
+      {
+        "id": "audit-08-11",
+        "text": "I handled seasonal staff housing at an independent beach hotel.",
+        "grade": 0
+      },
+      {
+        "id": "audit-08-12",
+        "text": "Forecast occupancy for a seasonal inn using spreadsheets and local event calendars.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "audit-09",
+    "family": "archives",
+    "brief": "Has anyone led a migration of archival finding aids into ArchivesSpace using EAD XML? We'd favor a university special collections setting.",
+    "rows": [
+      {
+        "id": "audit-09-01",
+        "text": "We hope to test an EAD import next year if the grant comes through.",
+        "grade": 0
+      },
+      {
+        "id": "audit-09-02",
+        "text": "Managed a local historical society's finding aid transfer to ArchivesSpace via EAD XML.",
+        "grade": 2
+      },
+      {
+        "id": "audit-09-03",
+        "text": "Compared folder counts against printed guides after a campus archive moved systems.",
+        "grade": 1
+      },
+      {
+        "id": "audit-09-04",
+        "text": "Cleaned EAD XML for 800 university finding aids and imported them into ArchivesSpace under the migration librarian.",
+        "grade": 2
+      },
+      {
+        "id": "audit-09-05",
+        "text": "A contractor migrated our finding aids. I arranged the training room.",
+        "grade": 0
+      },
+      {
+        "id": "audit-09-06",
+        "text": "Updated EAD finding aids for a public website with no repository migration.",
+        "grade": 1
+      },
+      {
+        "id": "audit-09-07",
+        "text": "Catalogued new collections directly in ArchivesSpace and assigned box numbers.",
+        "grade": 1
+      },
+      {
+        "id": "audit-09-08",
+        "text": "Searched ArchivesSpace for sources while writing my dissertation.",
+        "grade": 0
+      },
+      {
+        "id": "audit-09-09",
+        "text": "Ran special collections reading room security and visitor registration.",
+        "grade": 0
+      },
+      {
+        "id": "audit-09-10",
+        "text": "At a college special collections library I directed conversion of legacy finding aids. My batch loader brought encoded archival description files into ArchivesSpace.",
+        "grade": 3
+      },
+      {
+        "id": "audit-09-11",
+        "text": "Planned and ran the move of our university's rare manuscript guides into ArchivesSpace. I corrected the EAD XML and signed off after import.",
+        "grade": 3
+      },
+      {
+        "id": "audit-09-12",
+        "text": "Moved university email archives onto a new storage server.",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "audit-10",
+    "family": "food-production",
+    "brief": "We're seeking the person who ran changeover reduction on a packaging line using SMED. A bakery running short batches would be a good fit.",
+    "rows": [
+      {
+        "id": "audit-10-01",
+        "text": "Changed film and guides between cookie batches according to the existing standard.",
+        "grade": 1
+      },
+      {
+        "id": "audit-10-02",
+        "text": "Designed labels for short runs of premium baked goods.",
+        "grade": 0
+      },
+      {
+        "id": "audit-10-03",
+        "text": "Led SMED workshops at a bread plant where we switched products hourly. Moving film prep offline cut bagger downtime by a third.",
+        "grade": 3
+      },
+      {
+        "id": "audit-10-04",
+        "text": "Our bakery's SMED project happened before I joined. I work on ingredient purchasing.",
+        "grade": 0
+      },
+      {
+        "id": "audit-10-05",
+        "text": "Measured packaging downtime by cause for the plant improvement group.",
+        "grade": 1
+      },
+      {
+        "id": "audit-10-06",
+        "text": "Enrolled in a changeover reduction class starting next month.",
+        "grade": 0
+      },
+      {
+        "id": "audit-10-07",
+        "text": "Coordinated shift handovers in the packing department.",
+        "grade": 0
+      },
+      {
+        "id": "audit-10-08",
+        "text": "Coached a stamping shop in SMED on production presses.",
+        "grade": 1
+      },
+      {
+        "id": "audit-10-09",
+        "text": "Sold flour to three plants with automated packaging lines.",
+        "grade": 0
+      },
+      {
+        "id": "audit-10-10",
+        "text": "Owned faster packer resets for small runs of pastries. We timed every step and moved internal tasks outside the stop using single-minute exchange of die methods.",
+        "grade": 3
+      },
+      {
+        "id": "audit-10-11",
+        "text": "Timed wrapper changes and built mobile tooling carts for the SMED lead at a small-batch bakery.",
+        "grade": 2
+      },
+      {
+        "id": "audit-10-12",
+        "text": "Ran a SMED project to halve carton size change time on a detergent packing line.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "audit-11",
+    "family": "wildlife",
+    "brief": "We're looking for a field lead who has estimated bird abundance by distance sampling. Wetland surveys by boat would transfer well.",
+    "rows": [
+      {
+        "id": "audit-11-01",
+        "text": "Ordered field guides for a bird survey program.",
+        "grade": 0
+      },
+      {
+        "id": "audit-11-02",
+        "text": "Selected transects and trained observers to use rangefinders for a deer census.",
+        "grade": 1
+      },
+      {
+        "id": "audit-11-03",
+        "text": "I designed and analyzed distance sampling surveys for breeding songbirds in upland forests.",
+        "grade": 2
+      },
+      {
+        "id": "audit-11-04",
+        "text": "Directed boat surveys of herons in a tidal lagoon. My distance sampling analysis gave the managers a head count adjusted for missed birds.",
+        "grade": 3
+      },
+      {
+        "id": "audit-11-05",
+        "text": "Built the detection model and extrapolated bird numbers from boat transects collected by our wetland crew chief.",
+        "grade": 2
+      },
+      {
+        "id": "audit-11-06",
+        "text": "Hoping to run the next wetland bird census once I learn the sampling method.",
+        "grade": 0
+      },
+      {
+        "id": "audit-11-07",
+        "text": "Ran marsh bird counts from skiffs and produced the population estimates. We recorded sighting distances along transects and I fitted detection curves.",
+        "grade": 3
+      },
+      {
+        "id": "audit-11-08",
+        "text": "Calculated density and abundance from offshore transect distances as the junior analyst on a marsh survey.",
+        "grade": 2
+      },
+      {
+        "id": "audit-11-09",
+        "text": "Studied distance running routes around a wetland reserve.",
+        "grade": 0
+      },
+      {
+        "id": "audit-11-10",
+        "text": "Logged bird sightings from a canoe for a regional species checklist.",
+        "grade": 1
+      },
+      {
+        "id": "audit-11-11",
+        "text": "Piloted the survey launch while ornithologists estimated bird abundance by distance sampling.",
+        "grade": 0
+      },
+      {
+        "id": "audit-11-12",
+        "text": "Counted nesting pairs from aerial images and supplied raw totals.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "audit-12",
+    "family": "customer-support",
+    "brief": "We need someone who has owned the rollout of Zendesk ticket routing with triggers. An operation supporting several languages would be helpful.",
+    "rows": [
+      {
+        "id": "audit-12-01",
+        "text": "Wrote Zendesk triggers for satisfaction surveys and closure notifications.",
+        "grade": 1
+      },
+      {
+        "id": "audit-12-02",
+        "text": "Managed network routing for the multilingual call center.",
+        "grade": 0
+      },
+      {
+        "id": "audit-12-03",
+        "text": "Took Zendesk routing live across four language desks. I built the triggers, checked fallback assignments and managed the cutover.",
+        "grade": 3
+      },
+      {
+        "id": "audit-12-04",
+        "text": "Owned deployment of the rules sending tickets to regional agents in Zendesk. My triggers handled Spanish and Portuguese requests separately.",
+        "grade": 3
+      },
+      {
+        "id": "audit-12-05",
+        "text": "Drafted a business case for a Zendesk rollout that was shelved.",
+        "grade": 0
+      },
+      {
+        "id": "audit-12-06",
+        "text": "Delivered trigger-based Zendesk assignment from pilot to launch for a single English help desk.",
+        "grade": 2
+      },
+      {
+        "id": "audit-12-07",
+        "text": "Documented queue rules and audited misrouted cases during a help desk migration.",
+        "grade": 1
+      },
+      {
+        "id": "audit-12-08",
+        "text": "I was accountable for getting requests to the right translators at launch. Set up conditional triggers in Zendesk to assign each ticket by locale.",
+        "grade": 3
+      },
+      {
+        "id": "audit-12-09",
+        "text": "Tagged French and English tickets by hand before assigning them to queues.",
+        "grade": 1
+      },
+      {
+        "id": "audit-12-10",
+        "text": "Answered German tickets that reached me via Zendesk triggers.",
+        "grade": 0
+      },
+      {
+        "id": "audit-12-11",
+        "text": "Our outsourcing partner configured all Zendesk routing. I ran payroll.",
+        "grade": 0
+      },
+      {
+        "id": "audit-12-12",
+        "text": "Configured and tested language-based assignment triggers for the Zendesk administrator leading our rollout.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "audit-13",
+    "family": "landscape",
+    "brief": "For our city parks team, find a designer who led rain garden design using Civil 3D. Public recreation sites are our preference.",
+    "rows": [
+      {
+        "id": "audit-13-01",
+        "text": "Owned Civil 3D design of planted stormwater depressions at private office complexes.",
+        "grade": 2
+      },
+      {
+        "id": "audit-13-02",
+        "text": "Produced grading surfaces and planting basin details in Civil 3D for the lead on a park rain garden.",
+        "grade": 2
+      },
+      {
+        "id": "audit-13-03",
+        "text": "Specified plants for neighborhood bioswales and supervised installation.",
+        "grade": 1
+      },
+      {
+        "id": "audit-13-04",
+        "text": "My proposal to design a park rain garden was unsuccessful.",
+        "grade": 0
+      },
+      {
+        "id": "audit-13-05",
+        "text": "Purchased Civil 3D seats for staff designing rain gardens.",
+        "grade": 0
+      },
+      {
+        "id": "audit-13-06",
+        "text": "Maintained park rain gardens after the civil designers handed them over.",
+        "grade": 0
+      },
+      {
+        "id": "audit-13-07",
+        "text": "Presented a visiting designer's rain garden drawings at a council meeting.",
+        "grade": 0
+      },
+      {
+        "id": "audit-13-08",
+        "text": "Surveyed slopes for the landscape architect and delivered Civil 3D contours.",
+        "grade": 1
+      },
+      {
+        "id": "audit-13-09",
+        "text": "Managed the park's summer recreation schedule.",
+        "grade": 0
+      },
+      {
+        "id": "audit-13-10",
+        "text": "Designed the rain gardens beside two public ball fields and issued the plans as project lead. I modeled each inlet and overflow in Civil 3D.",
+        "grade": 3
+      },
+      {
+        "id": "audit-13-11",
+        "text": "Graded recreation paths in Civil 3D, including drainage away from play areas.",
+        "grade": 1
+      },
+      {
+        "id": "audit-13-12",
+        "text": "Led bioretention design for a municipal playground. I used Autodesk Civil 3D to shape shallow planted basins that catch runoff.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "audit-14",
+    "family": "market-research",
+    "brief": "We're hiring a researcher to own choice-based conjoint studies in Sawtooth. Subscription pricing experience is especially relevant.",
+    "rows": [
+      {
+        "id": "audit-14-01",
+        "text": "Managed Sawtooth choice experiments on package sizes and prices for snack foods.",
+        "grade": 2
+      },
+      {
+        "id": "audit-14-02",
+        "text": "Recruited participants and checked response quality for a Sawtooth subscription study.",
+        "grade": 1
+      },
+      {
+        "id": "audit-14-03",
+        "text": "Built and tested a Sawtooth conjoint simulator comparing monthly plans for the project owner.",
+        "grade": 2
+      },
+      {
+        "id": "audit-14-04",
+        "text": "Led interviews about why paid subscribers cancel.",
+        "grade": 1
+      },
+      {
+        "id": "audit-14-05",
+        "text": "Used Sawtooth for a MaxDiff exercise ranking newsletter features.",
+        "grade": 1
+      },
+      {
+        "id": "audit-14-06",
+        "text": "Responsible for a full CBC project in Sawtooth Software, from plan attributes to recommendations on annual membership fees.",
+        "grade": 3
+      },
+      {
+        "id": "audit-14-07",
+        "text": "Led a Sawtooth study where households chose among streaming plans. I designed the choice sets and estimated willingness to pay for monthly upgrades.",
+        "grade": 3
+      },
+      {
+        "id": "audit-14-08",
+        "text": "Owned subscription billing and applied prices supplied by the research team.",
+        "grade": 0
+      },
+      {
+        "id": "audit-14-09",
+        "text": "Sat through a vendor presentation about choice-based conjoint.",
+        "grade": 0
+      },
+      {
+        "id": "audit-14-10",
+        "text": "Wrote landing page copy for a subscription pricing report.",
+        "grade": 0
+      },
+      {
+        "id": "audit-14-11",
+        "text": "We considered conjoint but decided against running any customer research.",
+        "grade": 0
+      },
+      {
+        "id": "audit-14-12",
+        "text": "Programmed the choice tasks and modeled utilities in Sawtooth under our subscription research director.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "audit-15",
+    "family": "construction",
+    "brief": "Looking for a superintendent who ran weekly pull planning with the Last Planner System. We work mostly on occupied hotel renovations.",
+    "rows": [
+      {
+        "id": "audit-15-01",
+        "text": "Led weekly pull planning using Last Planner on a new apartment tower.",
+        "grade": 2
+      },
+      {
+        "id": "audit-15-02",
+        "text": "Managed guest relocations so trades could access rooms during refurbishment.",
+        "grade": 1
+      },
+      {
+        "id": "audit-15-03",
+        "text": "Tracked missed commitments for the site lead's weekly planning meetings.",
+        "grade": 1
+      },
+      {
+        "id": "audit-15-04",
+        "text": "My weekly duties involved pulling inventory for a hotel contractor.",
+        "grade": 0
+      },
+      {
+        "id": "audit-15-05",
+        "text": "Stayed in a hotel where a Last Planner consultant was managing renovations.",
+        "grade": 0
+      },
+      {
+        "id": "audit-15-06",
+        "text": "The superintendent ran all pull planning. I checked subcontractors' insurance.",
+        "grade": 0
+      },
+      {
+        "id": "audit-15-07",
+        "text": "Facilitated the electrical breakout and reconciled commitments at weekly Last Planner pull sessions for an occupied hotel job.",
+        "grade": 2
+      },
+      {
+        "id": "audit-15-08",
+        "text": "Produced the final hotel renovation photographs.",
+        "grade": 0
+      },
+      {
+        "id": "audit-15-09",
+        "text": "Last Planner training was cancelled before I could attend.",
+        "grade": 0
+      },
+      {
+        "id": "audit-15-10",
+        "text": "Ran weekly Last Planner sessions during a live resort remodel. I had trade foremen work backward from room release dates while guests stayed upstairs.",
+        "grade": 3
+      },
+      {
+        "id": "audit-15-11",
+        "text": "Scheduled hospitality fit-outs in Primavera from a fixed master program.",
+        "grade": 1
+      },
+      {
+        "id": "audit-15-12",
+        "text": "As site superintendent I owned the weekly backward planning meetings for a hotel that remained open. We followed the Last Planner System floor by floor.",
+        "grade": 3
+      }
+    ]
+  },
+  {
+    "id": "audit-16",
+    "family": "education",
+    "brief": "Our district is looking for a teacher who led a rollout of structured peer feedback using Google Classroom rubrics, ideally in middle school writing.",
+    "rows": [
+      {
+        "id": "audit-16-01",
+        "text": "Coached teachers in paper-based peer conferences for young writers.",
+        "grade": 1
+      },
+      {
+        "id": "audit-16-02",
+        "text": "Moderated online discussion boards for a middle school literacy program.",
+        "grade": 1
+      },
+      {
+        "id": "audit-16-03",
+        "text": "Plan to try rubric-guided peer feedback next semester.",
+        "grade": 0
+      },
+      {
+        "id": "audit-16-04",
+        "text": "Introduced peer review across seventh grade English. I created shared rubrics in Google Classroom and trained teachers to have partners critique essay drafts against them.",
+        "grade": 3
+      },
+      {
+        "id": "audit-16-05",
+        "text": "Our middle school writing team asked me to lead the switch to student critiques. I published criteria in Classroom rubrics and modeled structured exchanges of feedback.",
+        "grade": 3
+      },
+      {
+        "id": "audit-16-06",
+        "text": "Designed and launched peer assessment with Google Classroom rubrics in undergraduate journalism.",
+        "grade": 2
+      },
+      {
+        "id": "audit-16-07",
+        "text": "Set up Classroom accounts for the middle school writing faculty.",
+        "grade": 0
+      },
+      {
+        "id": "audit-16-08",
+        "text": "Wrote a review of a book about classroom feedback.",
+        "grade": 0
+      },
+      {
+        "id": "audit-16-09",
+        "text": "My colleagues ran peer review. I handled attendance records.",
+        "grade": 0
+      },
+      {
+        "id": "audit-16-10",
+        "text": "Piloted paired draft reviews in my sixth grade class using our coordinator's Google Classroom rubrics and helped revise the process.",
+        "grade": 2
+      },
+      {
+        "id": "audit-16-11",
+        "text": "Led a district rollout of Google Classroom rubrics for students reviewing one another's science posters.",
+        "grade": 2
+      },
+      {
+        "id": "audit-16-12",
+        "text": "Graded eighth grade essays myself with the rubric feature in Google Classroom.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "audit-17",
+    "family": "retail",
+    "brief": "We want a merchant who took charge of assortment planning in Blue Yonder. Seasonal footwear is our main category.",
+    "rows": [
+      {
+        "id": "audit-17-01",
+        "text": "Applied to an internal rotation with the assortment planning group.",
+        "grade": 0
+      },
+      {
+        "id": "audit-17-02",
+        "text": "Forecast seasonal demand for footwear by region in Excel.",
+        "grade": 1
+      },
+      {
+        "id": "audit-17-03",
+        "text": "Designed window displays from a fixed selection of winter footwear.",
+        "grade": 0
+      },
+      {
+        "id": "audit-17-04",
+        "text": "The buyers planned assortments. I handled defective shoe returns.",
+        "grade": 0
+      },
+      {
+        "id": "audit-17-05",
+        "text": "Owned the spring running shoe range from line review to approval. I planned each store cluster's mix in Blue Yonder.",
+        "grade": 3
+      },
+      {
+        "id": "audit-17-06",
+        "text": "I sold shoes on the floor and received the seasonal assortment from headquarters.",
+        "grade": 0
+      },
+      {
+        "id": "audit-17-07",
+        "text": "Made the final calls on which boots and sandals to carry each season. Blue Yonder was where I developed and balanced our store assortments.",
+        "grade": 3
+      },
+      {
+        "id": "audit-17-08",
+        "text": "Built size and style ranges in Blue Yonder for the footwear director's winter buy.",
+        "grade": 2
+      },
+      {
+        "id": "audit-17-09",
+        "text": "Renewed vendor contracts for Blue Yonder software.",
+        "grade": 0
+      },
+      {
+        "id": "audit-17-10",
+        "text": "Prepared sell-through analysis for merchants deciding which sandals to retain.",
+        "grade": 1
+      },
+      {
+        "id": "audit-17-11",
+        "text": "Used Blue Yonder to replenish already selected shoe styles.",
+        "grade": 1
+      },
+      {
+        "id": "audit-17-12",
+        "text": "Ran assortment planning in Blue Yonder for year-round housewares.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "audit-18",
+    "family": "localization",
+    "brief": "We're looking for a localization lead who has shipped subtitles using memoQ, preferably for documentary series.",
+    "rows": [
+      {
+        "id": "audit-18-01",
+        "text": "Ran multilingual subtitle delivery for six episodes on coral reefs. I managed translation and final checks in memoQ before releasing the files.",
+        "grade": 3
+      },
+      {
+        "id": "audit-18-02",
+        "text": "Translated and checked documentary subtitle files in memoQ on a team led by the language producer.",
+        "grade": 2
+      },
+      {
+        "id": "audit-18-03",
+        "text": "Checked caption timing and line breaks on completed episodes.",
+        "grade": 1
+      },
+      {
+        "id": "audit-18-04",
+        "text": "Coordinated travel for a documentary shoot.",
+        "grade": 0
+      },
+      {
+        "id": "audit-18-05",
+        "text": "Interested in learning memoQ for my first subtitling assignment.",
+        "grade": 0
+      },
+      {
+        "id": "audit-18-06",
+        "text": "Managed memoQ subtitle production through delivery on a set of product tutorials.",
+        "grade": 2
+      },
+      {
+        "id": "audit-18-07",
+        "text": "Maintained translation memories in memoQ for print catalogs.",
+        "grade": 1
+      },
+      {
+        "id": "audit-18-08",
+        "text": "Someone else handled subtitles. I did voice casting for the documentary.",
+        "grade": 0
+      },
+      {
+        "id": "audit-18-09",
+        "text": "Led delivery of localized subtitles for a scripted comedy using memoQ.",
+        "grade": 2
+      },
+      {
+        "id": "audit-18-10",
+        "text": "I bought documentary distribution rights including access to subtitled editions.",
+        "grade": 0
+      },
+      {
+        "id": "audit-18-11",
+        "text": "Owned subtitle handoff for a serialized history documentary. My translators and I worked in memoQ and I signed off on every episode.",
+        "grade": 3
+      },
+      {
+        "id": "audit-18-12",
+        "text": "Created subtitle timecodes for interviews in a standalone caption editor.",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "audit-19",
+    "family": "process-control",
+    "brief": "Find a quality engineer who drove statistical process control with Minitab. We'd like experience in high-volume injection molding.",
+    "rows": [
+      {
+        "id": "audit-19-01",
+        "text": "Proposed launching SPC after next year's Minitab purchase.",
+        "grade": 0
+      },
+      {
+        "id": "audit-19-02",
+        "text": "Created Minitab control charts and investigated shifts for our high-volume molding line under the quality lead.",
+        "grade": 2
+      },
+      {
+        "id": "audit-19-03",
+        "text": "Measured molded parts with calipers and logged dimensions for the SPC team.",
+        "grade": 1
+      },
+      {
+        "id": "audit-19-04",
+        "text": "Ran an injection press and sent samples to engineers for Minitab analysis.",
+        "grade": 0
+      },
+      {
+        "id": "audit-19-05",
+        "text": "Implemented statistical monitoring across eight injection molding cells running around the clock. I selected the charts and maintained them in Minitab.",
+        "grade": 3
+      },
+      {
+        "id": "audit-19-06",
+        "text": "Analyzed a one-off experiment on mold cooling times in Minitab.",
+        "grade": 1
+      },
+      {
+        "id": "audit-19-07",
+        "text": "Audited control chart records against quality procedures at a plastics plant.",
+        "grade": 1
+      },
+      {
+        "id": "audit-19-08",
+        "text": "Handled freight claims for damaged molded products.",
+        "grade": 0
+      },
+      {
+        "id": "audit-19-09",
+        "text": "Owned SPC for a plant molding millions of bottle caps. I built control charts in Minitab and worked with operators on signals outside the limits.",
+        "grade": 3
+      },
+      {
+        "id": "audit-19-10",
+        "text": "Took a sales position with a distributor of statistical software.",
+        "grade": 0
+      },
+      {
+        "id": "audit-19-11",
+        "text": "Led Minitab control chart deployment for a continuous paper mill operation.",
+        "grade": 2
+      },
+      {
+        "id": "audit-19-12",
+        "text": "Directed the Minitab SPC program on a low-volume machining line.",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "audit-20",
+    "family": "fundraising",
+    "brief": "We're interested in someone who personally ran donor reactivation campaigns in Raiser's Edge. Experience bringing past arts patrons back would be welcome.",
+    "rows": [
+      {
+        "id": "audit-20-01",
+        "text": "The donor reactivation team used Raiser's Edge. I sold tickets at the box office.",
+        "grade": 0
+      },
+      {
+        "id": "audit-20-02",
+        "text": "Led the orchestra's campaign to win back former donors. I segmented lapsed patrons in Raiser's Edge and tracked renewed gifts through the final mailing.",
+        "grade": 3
+      },
+      {
+        "id": "audit-20-03",
+        "text": "Used Raiser's Edge to plan welcome calls for first-time donors.",
+        "grade": 1
+      },
+      {
+        "id": "audit-20-04",
+        "text": "Directed a Raiser's Edge campaign that persuaded former food bank donors to resume giving.",
+        "grade": 2
+      },
+      {
+        "id": "audit-20-05",
+        "text": "I received an appeal from the theatre after my own gifts stopped.",
+        "grade": 0
+      },
+      {
+        "id": "audit-20-06",
+        "text": "Took charge of reconnecting with ballet supporters who had skipped two giving seasons. I ran the outreach and measured returns in Raiser's Edge.",
+        "grade": 3
+      },
+      {
+        "id": "audit-20-07",
+        "text": "Entered donations and corrected addresses in Raiser's Edge for a gallery.",
+        "grade": 1
+      },
+      {
+        "id": "audit-20-08",
+        "text": "Wrote appeal copy for former donors to an animal shelter.",
+        "grade": 1
+      },
+      {
+        "id": "audit-20-09",
+        "text": "Maintained the theatre's lighting equipment for fundraising events.",
+        "grade": 0
+      },
+      {
+        "id": "audit-20-10",
+        "text": "Built the Raiser's Edge lists and executed reminder mailings for a museum development manager's donor recovery drive.",
+        "grade": 2
+      },
+      {
+        "id": "audit-20-11",
+        "text": "We're discussing a possible lapsed donor campaign for next winter.",
+        "grade": 0
+      },
+      {
+        "id": "audit-20-12",
+        "text": "Ran a full reactivation appeal through Raiser's Edge for a university engineering fund.",
+        "grade": 2
+      }
+    ]
+  }
+]
